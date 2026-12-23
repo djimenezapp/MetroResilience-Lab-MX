@@ -1,0 +1,108 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}\usepackage[T1]{fontenc}\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{amsmath,amssymb,lmodern,booktabs}\usepackage[letterpaper,margin=2.4cm]{geometry}
+\title{Modelo Ciudad, Red y Estación\\\large Formulación matemática de la afluencia diaria del Metro de la Ciudad de México}
+\author{Daniel Jiménez-Alcantar}\date{Diciembre de 2026}
+\begin{document}\maketitle
+\section{Ecuación general}
+$Y$ son las entradas de la estación $i$ en el día $t$, con $i$ de 1 a 195 y $t$ de 1 a 1,734. Solo entran los días abiertos y $\log$ es el logaritmo natural. $d(t)$ es el día de la semana, $k(t)$ la fecha del calendario y $\ell(i)$ la línea.
+\begin{equation}
+\log Y_{it} = \underbrace{\mu_{i}(t)+\pi P_{it}}_{\text{Estación}}
++ \underbrace{s_{i,d(t)}+h_i(t)+c_{i,k(t)}+w_t+g_{it}}_{\text{Ciudad}}
++ \underbrace{\delta_i V_{it}+\lambda_{it}}_{\text{Red}}
++ \underbrace{\varepsilon_{it}}_{\text{Sin explicar}}
+\end{equation}
+En entradas, los efectos se multiplican:
+\begin{equation}
+Y_{it} = e^{\mu_i(t)} e^{\pi P_{it}} e^{s_{i,d(t)}} e^{h_i(t)} e^{c_{i,k(t)}} e^{w_t} e^{g_{it}} e^{\delta_i V_{it}} e^{\lambda_{it}} e^{\varepsilon_{it}}
+\end{equation}
+Un efecto $e$ se lee como un cambio de $100\,(\exp(e)-1)$ por ciento.
+\section{Definición de cada término}
+\paragraph{Nivel de la estación.} $B_j$ son funciones triangulares con un nudo cada 90 días: dan la tendencia. Las fechas $\tau$ son cambios de nivel y reaperturas tras cierres de 14 días o más.
+\begin{equation}
+\mu_i(t)=\mu_i+\sum_{j} a_{ij}\,B_j(t)+\sum_{m} b_{im}\,\mathbf{1}\{t\ge\tau_{im}\}
+\end{equation}
+\paragraph{Operación parcial.} Un día abierto junto a un cierre suele tener servicio incompleto. Resultado: $\pi$ equivale a $-$11.0\%.
+\begin{equation}
+P_{it}=1 \;\text{ si } i \text{ cerró el día } t-1 \text{ o } t+1
+\end{equation}
+\paragraph{Semana.} Un efecto por día de la semana y por estación. Suma cero para no confundirse con el nivel.
+\begin{equation}
+\sum_{d=1}^{7}s_{id}=0
+\end{equation}
+\paragraph{Temporada.} $h(t)$ es la temporada común a toda la red. La otra suma es el ajuste de cada estación.
+\begin{equation}
+h_i(t)=h(t)+\sum_{r=1}^{3}\left[\alpha_{ir}\sin(\omega_r t)+\beta_{ir}\cos(\omega_r t)\right]
+\end{equation}
+\begin{equation}
+h(t)=\sum_{r=1}^{8}\left[\alpha_r\sin(\omega_r t)+\beta_r\cos(\omega_r t)\right]
+\end{equation}
+\begin{equation}
+\omega_r=\frac{2\pi r}{365.25}
+\end{equation}
+\paragraph{Calendario.} $m_k$ es el efecto de la fecha $k$ en la red y $\bar r_{ik}$ el promedio observado en la estación. Con pocos años de datos ($n_{ik}$ chica), la estación se acerca al efecto de la red. En un día ordinario, $c$ vale cero.
+\begin{equation}
+c_{ik}=m_k+\rho_{ik}\left(\bar r_{ik}-m_k\right)
+\end{equation}
+\begin{equation}
+\rho_{ik}=\frac{\sigma_{b,k}^{2}}{\sigma_{b,k}^{2}+\sigma_{w,k}^{2}/n_{ik}}
+\end{equation}
+\paragraph{Clima y sismos.} $R$ es la lluvia en mm y $Q$ marca los sismos del 19 y 22 de septiembre de 2022. Resultado: $-$0.4\%, $-$0.7\% y $-$3.8\%.
+\begin{equation}
+w_t=\theta_1\mathbf{1}\{10\le R_t<20\}+\theta_2\mathbf{1}\{R_t\ge 20\}+\theta_3 Q_t
+\end{equation}
+\paragraph{Cierre de una vecina.} $\mathcal{N}(i)$ son las estaciones contiguas en la misma línea. Cuentan los cierres de hasta 60 días y se omiten los días de operación parcial. Resultado: $\delta$ equivale a +30.2\% en la red y a +59\% en Allende.
+\begin{equation}
+V_{it}=\mathbf{1}\{\exists\, j\in\mathcal{N}(i):\ j \text{ cerrada en } t\}
+\end{equation}
+\begin{equation}
+\delta_i=\delta+\frac{n_i}{n_i+10}\left(\tilde\delta_i-\delta\right)
+\end{equation}
+\paragraph{Impulsos comunes.} $u$ es lo que dejan sin explicar los demás términos. La mediana excluye a la propia estación, para que no se explique a sí misma.
+\begin{equation}
+g_{it}=\operatorname{med}_{j\ne i}\,u_{jt}
+\end{equation}
+\begin{equation}
+\lambda_{it}=\operatorname{med}_{j\in\ell(i),\, j\ne i}\left(u_{jt}-g_{jt}\right)
+\end{equation}
+\section{Estimación y pruebas}
+\paragraph{Estimación.} Cada parte $q$ se ajusta con lo que dejan las demás, en seis vueltas. Nivel, semana y temporada usan regresión con penalización $\Lambda$. Calendario y vecinas usan medias y medianas. La función $\psi$ recorta los residuos a tres desviaciones, para que un día raro no arrastre al modelo.
+\begin{equation}
+\hat\beta^{(q)}=\arg\min_{\beta}\ \sum_{i,t}\left(\psi\!\left(r^{(-q)}_{it}\right)-x^{\top}_{it}\beta\right)^2+\beta^{\top}\Lambda_q\,\beta
+\end{equation}
+\paragraph{Cuánto explica cada parte.} Covarianza y varianza se miden dentro de cada estación. De aquí salen 67, 1, 19 y 13\%.
+\begin{equation}
+\phi_q=\frac{\operatorname{Cov}\left(q_{it},\ \log Y_{it}\right)}{\operatorname{Var}\left(\log Y_{it}\right)},\qquad \sum_q\phi_q=1
+\end{equation}
+\paragraph{Causa principal de una anomalía.} $S$ son los cinco días previos iguales en día de la semana, los mismos del detector. Se elige la parte que más empuja en la dirección del cambio.
+\begin{equation}
+\Delta q_{it}=q_{it}-\operatorname{med}_{s\in S_{it}} q_{is}
+\end{equation}
+\begin{equation}
+q^{*}_{it}=\arg\max_{q}\ \operatorname{sgn}\left(\Delta y_{it}\right)\Delta q_{it}
+\end{equation}
+\paragraph{Validación.} $y$ es $\log Y$ y $\mathcal{T}$ son semanas completas fuera de la estimación, en diez grupos. Resultado: 0.815 sin impulsos y 0.845 con impulsos.
+\begin{equation}
+R^2=1-\frac{\sum_{(i,t)\in\mathcal{T}}\left(y_{it}-\hat y_{it}\right)^2}{\sum_{(i,t)\in\mathcal{T}}\left(y_{it}-\bar y_i\right)^2}
+\end{equation}
+\paragraph{Prueba placebo.} Los mismos cierres se mueven $h$ días. Resultado: +32.5\% con $h=0$ y entre $-$1.0 y +0.9\% con $h=28$, 56, 84 y 112.
+\begin{equation}
+\delta(h)=\operatorname{med}\left\{r_{it}: V_{i,t-h}=1\right\}
+\end{equation}
+\paragraph{Por qué responden distinto.} $x$ es la razón de entradas de fin de semana a entre semana, $D$ la distancia al Zócalo y $M$ la afluencia media. $R^2$ de 0.70 en el feriado de febrero y 0.34 en Viernes Santo.
+\begin{equation}
+c_{ik}=\gamma_{0k}+\gamma_{1k}\,x_i+\gamma_{2k}\log(1+D_i)+\gamma_{3k}\log M_i+\eta_{ik}
+\end{equation}
+\section{Resultados}
+\begin{center}\begin{tabular}{llr}\toprule Nivel & Término & $\phi_q$ (\%)\\\midrule
+Ciudad & Semana $s$ & 49.7\\ & Calendario $c$ & 13.8\\ & Impulso de la red $g$ & 1.7\\ & Temporada $h$ & 1.6\\ & Clima y sismos $w$ & 0.0\\
+Red & Impulso de la línea $\lambda$ & 0.8\\ & Cierre de una vecina $\delta V$ & 0.2\\
+Estación & Nivel $\mu$ & 19.2\\ & Operación parcial $\pi P$ & 0.1\\
+Sin explicar & Residuo $\varepsilon$ & 12.8\\\bottomrule\end{tabular}\end{center}
+La suma difiere de 100 por redondeo.
+\section{Un ejemplo con números}
+Allende, 3 de abril de 2026: nivel, semana, temporada, Viernes Santo, clima, impulso de la red e impulso de la línea. No hubo operación parcial ni cierre de una vecina, así que esos factores valen 1. Hubo 9,898 entradas; el residuo es de $-$1.8\%.
+\begin{equation}
+\hat Y = 21{,}483\times 1.113\times 1.011\times 0.437\times 1.000\times 0.985\times 0.969 \approx 10{,}077
+\end{equation}
+\end{document}
