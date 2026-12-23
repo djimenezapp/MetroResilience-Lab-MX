@@ -1,0 +1,16 @@
+tipo,inicio,fin,evento,alcance,fuente,url
+Inundación,2024-06-27,,Vías inundadas entre Santa Marta y Los Reyes,L:A,N+,https://www.nmas.com.mx/ciudad-de-mexico/linea-a-metro-cdmx-hoy-27-de-junio-2024-suspension-de-servicio-por-inundaciones/
+Inundación,2025-06-03,,Línea A cerrada por agua acumulada en Zaragoza,L:A,Dinero en Imagen,https://www.dineroenimagen.com/actualidad/inundaciones-cdmx-metro-colapsa-vialidades-quedan-cerradas-videos
+Inundación,2025-09-28,,"Sin servicio de Guelatao a La Paz, bombeo de agua",L:A,El Financiero,https://www.elfinanciero.com.mx/cdmx/2025/09/28/linea-a-del-metro-estado-del-servicio-hoy-estaciones-cerradas-por-inundaciones-penon-viejo-y-acatitla/
+Inundación,2025-06-25,,Inundación de noche en la Línea A,L:A,Infobae,https://www.infobae.com/mexico/2025/06/26/linea-a-del-metro-cdmx-suspende-servicio-de-penon-viejo-a-la-paz-este-25-de-junio/
+Inundación,2025-09-02,,Tormenta de noche con alerta púrpura,L:A,Proceso,https://www.proceso.com.mx/nacional/cdmx/2025/9/2/tormentas-provocan-inundaciones-la-suspension-del-servicio-en-la-linea-del-metro-videos-358090.html
+Inundación,2025-09-14,,Cinco estaciones cerradas de noche en la Línea A,L:A,Infobae,https://www.infobae.com/mexico/2025/09/15/linea-a-del-metro-cdmx-suspende-servicio-de-guelatao-a-la-paz-por-inundaciones/
+Mantenimiento,2026-01-10,2026-01-11,Seis estaciones cerradas en la Línea B,L:B,Infobae,https://www.infobae.com/mexico/2026/01/10/metro-cdmx-estas-estaciones-de-la-linea-b-cierran-el-10-y-11-de-enero-de-2026/
+Mantenimiento,2026-09-14,,Cierre de Tláhuac a Lomas Estrella,L:12,Merca2.0,https://www.merca20.com/linea-12-metro-cdmx-estaciones-cerradas-hoy-14-septiembre-2026/
+Falla o accidente,2023-01-07,,Choque de trenes entre Potrero y La Raza,L:3,Excélsior,https://www.excelsior.com.mx/comunidad/metro-cdmx-hoy-7-de-enero-reportan-incidente-en-l3-y-desalojan-a-usuarios/1562884
+Falla o accidente,2024-04-10,,"Trenes detenidos de 10 a 15 minutos en la Línea 6, según usuarios",L:6,El Financiero,https://www.elfinanciero.com.mx/cdmx/2024/04/10/fallas-metro-cdmx-hoy-10-abril-2024-retrasos-lineas-2-3-6-7/
+Protesta,2025-05-15,2025-06-08,"Plantón de la CNTE, Zócalo cerrada 25 días: efecto en Allende",S:linea 2|allende,Excélsior,https://www.excelsior.com.mx/comunidad/metro-zocalo-cdmx-suma-22-dias-cerrado-y-todo-por-planton-de-la-cnte/1719869
+Protesta,2025-05-15,2025-06-08,El mismo plantón: efecto en toda la red,RED,La Prensa,https://oem.com.mx/la-prensa/metropoli/reabren-accesos-de-la-estacion-zocalo-tenochtitlan-tras-retiro-de-planton-de-la-cnte-24149751
+Protesta,2025-05-23,,Bloqueo en el aeropuerto: efecto en Hangares,S:linea 5|hangares,Capital CDMX,https://capital-cdmx.org/cierran-estaciones-del-metro-cdmx-por-protesta-de-la-cnte-caos-en-la-movilidad/
+Protesta,2024-05-30,,"Paso libre en tres estaciones de la Línea 3, entradas sin registrar",L:3,N+,https://www.nmas.com.mx/ciudad-de-mexico/sociedad/entrada-metro-cdmx-gratis-hoy-30-mayo-2024-cnte-toma-estaciones-da-paso-libre/
+Protesta,2022-06-02,,Paro de transportistas con bloqueos viales,RED,SDP Noticias,https://www.sdpnoticias.com/estados/cdmx/paro-de-transportistas-el-metro-de-la-cdmx-colapsa-como-alternativa-a-los-bloqueos/
