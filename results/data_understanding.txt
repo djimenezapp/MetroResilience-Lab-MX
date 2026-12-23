@@ -1,0 +1,8 @@
+raw (338130, 4) {'fecha': 1734, 'linea': 12, 'estacion': 163, 'afluencia': 54230}
+grid 338130 open 314920 not open 23210 pct 6.9
+closure spells 205 1 day 99 2-7 54 8-60 7 >60 45 days >60 22791 days <=60 419 series with a short closure 56
+network mean M by weekday [3.48 3.57 3.63 3.63 3.69 2.91 1.87] all 3.17
+Sunday/weekday p10 50 90 [0.34 0.5  0.74] min ('6', 'Norte 45') 0.21 max ('B', 'Garibaldi/Lagunilla') 1.41
+days beyond 20% 85 calendar 81 statutory 32 top 50 calendar 50 statutory 30 | calendar days 195 statutory 34
+noncalendar big [('2022-09-17', -23), ('2024-01-07', -23), ('2025-10-26', 22), ('2026-01-11', -22)]
+median abs deviation % ordinary 5.7 calendar 20.3

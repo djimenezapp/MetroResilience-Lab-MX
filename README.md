@@ -90,3 +90,5 @@ The original detector, alert list and manual investigation come from Trabajo Ter
 `code/spatial_model_terms.py` applies Moran and local Moran, a scan statistic, kriging, geographically weighted regression, k-means and SKATER to the station effects estimated by the explanatory model (`results/spatial_model_terms.txt`). It needs the caches written by `explanatory_model.py` and the `mgwr` package.
 
 `code/clustering.py` compares six partitioning algorithms, DBSCAN and HDBSCAN on the station effects, and groups the atypical days into families with Ward's method (`results/clustering.txt`). Run it after `spatial_model_terms.py`.
+
+`code/data_understanding.py` summarizes the exploration and preparation of the data (`results/data_understanding.txt`).
