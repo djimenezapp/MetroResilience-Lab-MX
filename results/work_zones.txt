@@ -1,0 +1,53 @@
+k 2 silhouette 0.5 ARI with Ward 1.0 stability 0.98 [78 35]
+k 3 silhouette 0.39 ARI with Ward 0.65 stability 0.94 [39 49 25]
+k 4 silhouette 0.37 ARI with Ward 0.85 stability 0.82 [24 37 41 11]
+k 5 silhouette 0.37 ARI with Ward 0.86 stability 0.84 [22 24 43 13 11]
+           mid   sat   sun   feb  fri    wc  xmas  unam  ipn  sep   dc
+level                                                                 
+0      15909.5 -36.8 -66.8 -59.3 -0.6 -41.0 -83.1  -1.6  0.4 -2.8  6.5
+1      22210.5 -25.4 -53.6 -48.3  1.9 -38.6 -73.4  -2.1 -0.6 -3.3  7.6
+2      17852.0 -16.7 -45.7 -42.3  3.1 -33.9 -67.3  -1.9 -0.5 -2.1  6.4
+other types        mid   sat   sun   feb  fri    wc  xmas  unam   ipn  sep   dc
+0  20246.0 -39.9 -63.7 -55.9 -1.2 -55.5 -77.0  -3.6 -11.6 -9.7  6.1
+2  16768.0  -4.5 -30.3 -30.6  5.0 -28.0 -65.0  -1.5   0.5 -0.2  3.5
+work destinations 25                               mid   sat   sun  fri    wc
+Norte 45                   6934.0 -37.0 -80.0 -2.0 -22.0
+Barranca del Muerto       41467.0 -46.0 -73.0 -3.0 -51.0
+Hospital 20 de Noviembre  12243.0 -52.0 -72.0 -2.0 -47.0
+Instituto del Petróleo     9826.0 -45.0 -71.0 -2.0 -37.0
+Polanco                   41338.0 -48.0 -70.0 -4.0 -53.0
+San Pedro de los Pinos    13318.0 -44.0 -70.0 -2.0 -68.0
+Vallejo                    8204.0 -29.0 -69.0  1.0 -21.0
+Juanacatlán                7584.0 -45.0 -69.0  1.0 -43.0
+Hospital General          20424.0 -52.0 -69.0 -2.0 -33.0
+Mexicaltzingo             18189.0 -40.0 -68.0  3.0 -45.0
+División del Norte        15909.0 -36.0 -67.0  1.0 -42.0
+San Joaquín               28233.0 -39.0 -67.0 -4.0 -36.0
+Patriotismo               20145.0 -40.0 -67.0 -1.0 -42.0
+Doctores                  12326.0 -36.0 -66.0 -0.0 -24.0
+Eugenia                   14352.0 -33.0 -65.0  0.0 -36.0
+Insurgentes Sur           37928.0 -42.0 -65.0 -1.0 -49.0
+Chilpancingo              43395.0 -31.0 -63.0  1.0 -35.0
+Sevilla                   21940.0 -37.0 -62.0  0.0 -18.0
+Eje Central               12992.0 -36.0 -61.0 -0.0 -34.0
+San Antonio               13072.0 -32.0 -61.0 -1.0 -47.0
+Parque de los Venados     11498.0 -41.0 -60.0 -3.0 -41.0
+Aquiles Serdán            13781.0 -33.0 -60.0 -0.0 -41.0
+Mixiuhca                  23765.0 -32.0 -60.0 -1.0 -41.0
+San Antonio Abad          20077.0 -29.0 -59.0  2.0   NaN
+Auditorio                 35815.0 -35.0 -56.0  1.0 -13.0
+test fri -0.6 2.4 p 0.0 n 25 88
+test wc -41.0 -35.2 p 0.38411 n 24 87
+test xmas -83.1 -71.5 p 0.0 n 25 88
+test unam -1.6 -2.0 p 0.08818 n 25 88
+test ipn 0.4 -0.6 p 0.00188 n 25 88
+test sep -2.8 -2.9 p 0.9862 n 25 88
+mean nearest distance 1.24 random 2.27 p 0.0001
+zones at 1.2 km [['San Antonio Abad', 'Doctores'], ['San Pedro de los Pinos', 'San Antonio'], ['Hospital 20 de Noviembre', 'Insurgentes Sur'], ['Eugenia', 'División del Norte', 'Parque de los Venados'], ['Polanco', 'Auditorio'], ['Juanacatlán', 'Chilpancingo', 'Patriotismo'], ['Instituto del Petróleo', 'Norte 45', 'Vallejo']] alone ['Sevilla', 'Hospital General', 'Aquiles Serdán', 'San Joaquín', 'Barranca del Muerto', 'Mixiuhca', 'Mexicaltzingo', 'Eje Central']
+zones at 1.5 km [['San Antonio Abad', 'Hospital General', 'Doctores'], ['Eugenia', 'División del Norte', 'San Pedro de los Pinos', 'San Antonio', 'Eje Central', 'Parque de los Venados', 'Hospital 20 de Noviembre', 'Insurgentes Sur'], ['San Joaquín', 'Polanco', 'Auditorio'], ['Juanacatlán', 'Chilpancingo', 'Patriotismo'], ['Instituto del Petróleo', 'Norte 45', 'Vallejo']] alone ['Sevilla', 'Aquiles Serdán', 'Barranca del Muerto', 'Mixiuhca', 'Mexicaltzingo']
+zones at 1.8 km [['San Antonio Abad', 'Hospital General', 'Doctores'], ['Sevilla', 'Juanacatlán', 'Eugenia', 'División del Norte', 'San Joaquín', 'Polanco', 'Auditorio', 'San Pedro de los Pinos', 'San Antonio', 'Barranca del Muerto', 'Chilpancingo', 'Patriotismo', 'Eje Central', 'Parque de los Venados', 'Hospital 20 de Noviembre', 'Insurgentes Sur'], ['Instituto del Petróleo', 'Norte 45', 'Vallejo']] alone ['Aquiles Serdán', 'Mixiuhca', 'Mexicaltzingo']
+weekday entries 504756.0 share weekday 12.6 share Sunday 8.2
+corr sun-fri in commuting       sun   fri    wc
+sun  1.00  0.65  0.20
+fri  0.65  1.00  0.16
+wc   0.20  0.16  1.00

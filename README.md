@@ -91,4 +91,6 @@ The original detector, alert list and manual investigation come from Trabajo Ter
 
 `code/clustering.py` compares six partitioning algorithms, DBSCAN and HDBSCAN on the station effects, and groups the atypical days into families with Ward's method (`results/clustering.txt`). Run it after `spatial_model_terms.py`.
 
+`code/work_zones.py` divides the commuting stations by their weekend and holiday effects, finds the 25 work-destination stations and their five zones, and tests them with signals not used to form them (`results/work_zones.txt`). Run it after `spatial_model_terms.py`.
+
 `code/data_understanding.py` summarizes the exploration and preparation of the data (`results/data_understanding.txt`).
