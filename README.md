@@ -25,6 +25,7 @@ The same detector (Prophet + robust weekday score) is run twice: with statutory 
 | `data/` | Cleaned inputs |
 | `results/` | Tables and full numeric output |
 | `figures/` | Figures 1–5 (300 dpi) |
+| `visor/` | Interactive viewer (in Spanish) |
 
 **Data files**
 
@@ -51,6 +52,16 @@ The first run fits about 4,700 Prophet models and trains the classifiers at each
 | `prospective.py` | Alerts vs. the rest, August–September 2026 (Table 3) |
 | `sensitivity.py` | Detector settings, causes, Moran's I, calibrated intervals |
 | `figs.py` | Figures 1–5 |
+
+## Interactive viewer
+
+`visor/` is a static page with a map of the 195 series, the daily timeline, each station's history and the model comparison. To open it locally:
+
+```bash
+python -m http.server 8000 --directory visor
+```
+
+Then go to `http://localhost:8000`. The JSON files in `visor/` hold precomputed results.
 
 ## Limits
 

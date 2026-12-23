@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Visor del Metro CDMX</title>
+<meta name="description" content="Visor interactivo de la afluencia del Metro de la Ciudad de México, 2022 a 2026. Se elige un día o una fecha del calendario y el mapa muestra qué estaciones se salieron de lo esperado; al tocar una estación aparece su historia. Mapa de líneas sobre fondo blanco con naranja. También: tablero, geovisor, anomalías, resiliencia urbana.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121110);--ink:light-dark(#161412,#f4f1ee);--mut:light-dark(#5f5a55,#b0a9a2);--line:light-dark(#dedad5,#3a3633);--soft:light-dark(#f4f2ef,#1f1d1b);--or:#f56a1d;--orT:light-dark(#b84300,#ff9a5c);--neg:light-dark(#1f6fd1,#5ba4f7);--zero:light-dark(#cfcac4,#5b5651)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.4vw,48px);padding-inline:max(4vw,16px)}.in{max-width:1240px;margin:auto}
+h1,h2,h3,p{margin:0}h1{font-weight:800;font-size:clamp(30px,4.6vw,50px);line-height:1.04;text-wrap:balance}h2{font-weight:800;font-size:clamp(23px,2.6vw,32px);line-height:1.12;text-wrap:balance}h3{font-weight:800;font-size:19px;line-height:1.2}
+.mut{color:var(--mut)}small{font-size:14px;color:var(--mut)}b{font-weight:800}
+button,select,input{font:600 16px Figtree,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;min-height:44px;padding:0 12px;max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--ink)}[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.scroll{overflow-x:auto}
+[hidden]{display:none!important}svg{display:block;width:100%}svg text{font-family:Figtree,system-ui,sans-serif;fill:var(--mut);font-size:13px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>#top{background:var(--or);color:#161412}#top .in{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px 48px;align-items:end}#top p{font-size:17px;max-width:52ch}@media(max-width:820px){#top .in{grid-template-columns:minmax(0,1fr)}}</style>
+<header id="top" class="band"><div class="in"><h1>Casi la mitad de las anomalías del Metro estaban en el calendario</h1><p>El 9% de los días concentra el 47% de las anomalías críticas. Elige un día o una fecha y mira qué pasó en cada una de las 195 estaciones, de enero de 2022 a septiembre de 2026.</p></div></header>
+
+<style>#exp .g{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 32px;margin-top:16px}#map{aspect-ratio:1/1.03;max-height:78vh;touch-action:manipulation}#map circle{cursor:pointer}#key{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mut)}#ramp{width:150px;height:12px;border-radius:6px}#big{font-weight:800;font-size:clamp(34px,4vw,48px);line-height:1}#side{display:flex;flex-direction:column;gap:14px}#top10{list-style:none;margin:0;padding:0}#top10 button{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:6px 4px;align-items:center;background:none}#top10 button:hover{background:var(--soft)}.ln{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:7px;color:#fff;font-weight:800;font-size:14px;padding:0 5px}.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.nums b{display:block;font-size:22px;line-height:1.15}@media(max-width:760px){#exp .g{grid-template-columns:minmax(0,1fr)}#side{order:-1}#top10 li:nth-child(n+6){display:none}}</style>
+<main><section id="exp" class="band"><div class="in">
+<div class="row" role="group" aria-label="Qué ver en el mapa"><button id="mDia" aria-pressed="true">Un día</button><button id="mFec" aria-pressed="false">Una fecha del calendario</button><button id="mPat" aria-pressed="false">Dónde se concentran</button></div>
+<div class="row" style="margin-top:12px" id="cDia"><button id="prev" aria-label="Día anterior">←</button><input type="date" id="dia" aria-label="Día" min="2022-01-01" max="2026-09-30"><button id="next" aria-label="Día siguiente">→</button><select id="ej" aria-label="Días para empezar"></select></div>
+<div class="row" style="margin-top:12px" id="cFec" hidden><select id="fec" aria-label="Fecha del calendario"></select></div>
+<div class="row" style="margin-top:12px" id="cPat" hidden><button id="pC" aria-pressed="true">En fechas del calendario</button><button id="pO" aria-pressed="false">En días ordinarios</button></div>
+<div class="g"><div><svg id="map" role="img" aria-label="Mapa de estaciones"></svg><div id="key"></div>
+<div class="row" style="margin-top:10px"><button id="zAll" aria-pressed="true">Toda la red</button><button id="zCen" aria-pressed="false">Centro</button><select id="sel" aria-label="Buscar estación"></select></div></div>
+<div id="side" aria-live="polite"><div><h2 id="tt">Cargando datos…</h2><p id="sub" class="mut" style="margin-top:4px"></p></div><div id="body"></div><div><h3 id="lt"></h3><ul id="top10"></ul></div></div></div>
+</div></section>
+
+<style>#cal{background:var(--soft)}#tl{height:210px;cursor:pointer;margin-top:12px}#cal .h,#estc .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;align-items:end}#cal p{max-width:66ch;margin-top:8px}</style>
+<section id="cal" class="band"><div class="in"><div class="h"><div><h2 id="ct"></h2><p id="cp"></p></div><div class="row" role="group" aria-label="Qué fechas conoce el detector"><button id="kA" aria-pressed="true">Solo feriados oficiales</button><button id="kB" aria-pressed="false">También fechas culturales</button></div></div>
+<svg id="tl" role="img" aria-label="Porcentaje diario de estaciones en anomalía crítica"></svg><small>Cada barra es un día: porcentaje de estaciones abiertas en anomalía crítica. En naranja, las fechas del calendario. Toca una barra para verla en el mapa.</small></div></section>
+
+<style>#sc{height:300px;margin-top:12px;cursor:crosshair}#tip{min-height:24px;margin-top:6px;font-size:15px}#inv{margin:14px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:0 24px}#inv button{border:0;border-top:1px solid var(--line);border-radius:0;width:100%;text-align:left;background:none;padding:8px 0;font-weight:400}</style>
+<section id="estc" class="band"><div class="in"><div class="h"><div><h2 id="en"></h2><p id="es" class="mut" style="margin-top:6px"></p></div><div class="row" id="yrs" role="group" aria-label="Año"></div></div>
+<svg id="sc" role="img" aria-label="Afluencia diaria de la estación"></svg><p id="tip" class="mut"></p><div id="invb"></div></div></section>
+
+<style>#mod{background:var(--soft)}#mod .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px;margin-top:20px}#mod p{max-width:66ch;margin-top:8px}.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;padding:6px 0}.bar i{display:block;height:20px;border-radius:0 4px 4px 0;background:var(--zero);min-width:2px}.bar.hi i{background:var(--or)}.bar b{text-align:right}@media(max-width:760px){#mod .g{grid-template-columns:minmax(0,1fr)}.bar{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.4em}}</style>
+<section id="mod" class="band"><div class="in"><h2>Una tabla de fechas predice tan bien como el aprendizaje automático</h2><p>Precisión promedio al ordenar estaciones y días por riesgo, uno a dos meses antes. Más alto es mejor; la diferencia entre la tabla y XGBoost no es significativa.</p>
+<div class="g"><div><h3>Todos los días</h3><div id="b1"></div></div><div><h3>Solo días ordinarios</h3><div id="b2"></div><small id="b3"></small></div></div></div></section>
+
+<style>#not .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px;margin-top:16px}#not p{margin-top:6px}@media(max-width:820px){#not .g{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="not" class="band"><div class="in"><h2>Cómo leer el visor</h2><div class="g">
+<div><h3>Anomalía crítica</h3><p>Un día en que la afluencia se sale del rango esperado según dos métodos a la vez: el pronóstico de Prophet al 95% y la comparación con las semanas previas. Es una desviación estadística, no un incidente confirmado.</p></div>
+<div><h3>Los dos calendarios</h3><p>El detector se corre dos veces: con los feriados oficiales y agregando Semana Santa, Pascua y once fechas culturales. Lo que desaparece en la segunda corrida ya se podía prever.</p></div>
+<div><h3>Datos</h3><p>Afluencia diaria por línea y estación de la Secretaría de Movilidad (<a style="color:var(--orT)" href="https://datos.cdmx.gob.mx/dataset/afluencia-diaria-del-metro-cdmx">Datos Abiertos CDMX</a>). Las causas vienen de 371 casos investigados a mano en fuentes públicas dentro del TT 2026-B125 de ESCOM-IPN. Las coordenadas son aproximadas.</p></div></div></div></section></main>
+
+<script>{
+const $=i=>document.getElementById(i),esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),nf=v=>v.toLocaleString('es-MX'),pc=v=>(v>0?'+':v<0?'−':'')+nf(Math.abs(v))+'%';
+const LC={1:'#e0418c',2:'#1766b5',3:'#8f7c00',4:'#3f938a',5:'#b38a00',6:'#d0281c',7:'#d86a10',8:'#00873c',9:'#6b4038',A:'#92278f',B:'#6f7a78',12:'#a08a1e'};
+const D0=Date.UTC(2022,0,1),iso=i=>new Date(D0+i*864e5).toISOString().slice(0,10),idx=s=>Math.round((Date.parse(s+'T00:00:00Z')-D0)/864e5);
+const fl=(i,o={weekday:'long',day:'numeric',month:'long',year:'numeric'})=>new Date(D0+i*864e5).toLocaleDateString('es-MX',{...o,timeZone:'UTC'});
+const EJ=[['2026-04-03','Viernes Santo de 2026'],['2026-06-11','Inauguración del Mundial'],['2024-12-24','Nochebuena de 2024'],['2023-11-02','Día de Muertos de 2023'],['2025-09-15','15 de septiembre de 2025'],['2025-11-14','Alza de noviembre de 2025'],['2026-09-16','Independencia de 2026']];
+const AP={A:{t:[['Tabla de fechas',.392],['XGBoost, calendario',.354],['XGBoost + Prophet',.347],['Bosque aleatorio',.247],['Tasa de la estación',.030]],o:[['Tabla de fechas',.014],['XGBoost, calendario',.023],['XGBoost + Prophet',.024],['Bosque aleatorio',.019],['Tasa de la estación',.020]],p:'1.5'},B:{t:[['Tabla de fechas',.066],['XGBoost, calendario',.126],['XGBoost + Prophet',.142],['Bosque aleatorio',.108],['Tasa de la estación',.024]],o:[['Tabla de fechas',.018],['XGBoost, calendario',.040],['XGBoost + Prophet',.042],['Bosque aleatorio',.044],['Tasa de la estación',.022]],p:'1.8'}};
+let S={m:'Dia',d:idx('2026-04-03'),k:'A',e:44,f:5,p:'C',z:'All',y:2026},B,N,yr={},es={},hov=null,tick=0;
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()});
+const css=v=>`var(--${v})`,mix=(v,m)=>v==null?'none':`color-mix(in oklab,${v<0?css('neg'):css('or')} ${Math.min(100,Math.round(Math.abs(v)/m*100))}%,${css('zero')})`;
+const seq=(v,a,b)=>`color-mix(in oklab,${css('or')} ${Math.round(Math.max(0,Math.min(1,(v-a)/(b-a)))*100)}%,${css('zero')})`;
+const press=(ids,on)=>ids.forEach(i=>$(i).setAttribute('aria-pressed',i===on));
+const save=()=>{};
+
+function vals(){ // value, colour, ring and text per station
+ if(S.m==='Fec'){const p=B.prof[S.f];return p.v.map(v=>({v,c:mix(v,60),t:v==null?'sin dato':pc(v)}))}
+ if(S.m==='Pat')return B.st.map(s=>{const v=S.p==='C'?s.c:s.o;return{v,c:S.p==='C'?seq(v,8,22):seq(v,.6,3),t:nf(v)+'%'}});
+ const y=+iso(S.d).slice(0,4),Y=yr[y];if(!Y)return null;const j=S.d-Y.i0,r=S.k==='A'?Y.a[j]:Y.b[j],bit=S.k==='A'?1:2;
+ return r.map((v,i)=>{const f=+Y.f[j][i];return{v:f===4?null:v,x:f!==4&&(f&bit)>0,off:f===4,c:mix(f===4?null:v,60),t:f===4?'cerrada':pc(v)}})}
+
+function drawMap(V){
+ const W=600,H=620,cen=S.z==='Cen',b=cen?[-99.185,-99.115,19.398,19.458]:[-99.225,-98.955,19.278,19.545],kx=.944,sc=Math.min((W-24)/((b[1]-b[0])*kx),(H-24)/(b[3]-b[2])),ox=(W-(b[1]-b[0])*kx*sc)/2,oy=(H-(b[3]-b[2])*sc)/2;
+ const X=s=>ox+(s.x-b[0])*kx*sc,Y=s=>oy+(b[3]-s.y)*sc,by={};B.st.forEach(s=>(by[s.l]??=[]).push(s));
+ let h=Object.entries(by).map(([l,a])=>`<polyline points="${a.map(s=>X(s).toFixed(1)+','+Y(s).toFixed(1))}" fill="none" stroke="${LC[l]}" stroke-width="${cen?6:4}" stroke-linejoin="round" stroke-linecap="round" opacity=".38"/>`).join('');
+ const o=B.st.map((s,i)=>i).sort((p,q)=>B.st[q].m-B.st[p].m);
+ const R=i=>(cen?1.9:1)*(3.4+Math.sqrt(B.st[i].m)/40);
+ h+=o.map(i=>{const s=B.st[i],v=V[i],r=R(i);return`<circle data-i="${i}" cx="${X(s).toFixed(1)}" cy="${Y(s).toFixed(1)}" r="${r.toFixed(1)}" fill="${v.off||v.v==null?css('bg'):v.c}" stroke="${v.off||v.v==null?css('mut'):v.x?css('ink'):css('bg')}" stroke-width="${v.x?2:1}" ${v.off?'stroke-dasharray="2 2"':''}><title>${esc(s.n)} (línea ${s.l}): ${v.t}</title></circle>`}).join('');
+ const s=B.st[S.e],x=X(s),y=Y(s);
+ if(x>0&&x<W&&y>0&&y<H)h+=`<circle cx="${x}" cy="${y}" r="${R(S.e)+6}" fill="none" stroke="${css('ink')}" stroke-width="2.5" pointer-events="none"/><text x="${x>W*.62?x-R(S.e)-12:x+R(S.e)+12}" y="${y+5}" text-anchor="${x>W*.62?'end':'start'}" style="fill:var(--ink);font-weight:800;font-size:17px;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round" pointer-events="none">${esc(s.n)}</text>`;
+ $('map').setAttribute('viewBox',`0 0 ${W} ${H}`);$('map').innerHTML=h;
+ $('key').innerHTML=S.m==='Pat'?`<span>${S.p==='C'?'8%':'0.6%'}</span><span id="ramp" style="background:linear-gradient(90deg,${css('zero')},${css('or')})"></span><span>${S.p==='C'?'22%':'3%'} de sus días</span><span>Tamaño: afluencia media</span>`:`<span>−60%</span><span id="ramp" style="background:linear-gradient(90deg,${css('neg')},${css('zero')},${css('or')})"></span><span>+60%</span>${S.m==='Dia'?'<span>Borde oscuro: anomalía crítica</span><span>Punteada: cerrada</span>':''}`;}
+
+function side(V){
+ const cnt=V.map((v,i)=>({...v,i})).filter(v=>v.v!=null);let L;
+ if(S.m==='Dia'){const d=S.d,n=cnt.filter(v=>v.x).length,k=S.k==='A',dv=k?B.da[d]:B.db[d];
+  $('tt').textContent=fl(d).replace(/^./,c=>c.toUpperCase());$('sub').textContent=B.tag[d]||(iso(d)==='2026-06-11'?'Inauguración del Mundial: sin clases y con trabajo a distancia':'Día ordinario');
+  $('body').innerHTML=`<p id="big">${n} de ${cnt.length}</p><p>estaciones abiertas en anomalía crítica</p><div class="nums" style="margin-top:14px"><div><b>${nf(B.tot[d])}</b><small>entradas en la red</small></div><div><b>${pc(dv)}</b><small>frente a lo esperado</small></div><div><b>${195-cnt.length}</b><small>series cerradas</small></div></div>`;
+  $('lt').textContent=n?'Las que más se desviaron':'Mayores desviaciones, sin anomalía crítica';L=(n?cnt.filter(v=>v.x):cnt).sort((a,b)=>Math.abs(b.v)*Math.sqrt(B.st[b.i].m)-Math.abs(a.v)*Math.sqrt(B.st[a.i].m))}
+ else if(S.m==='Fec'){const p=B.prof[S.f];$('tt').textContent=p.t;$('sub').textContent=`Promedio de ${p.yr.length} años, ${p.yr[0]} a ${p.yr.at(-1)}`;
+  $('body').innerHTML=`<p id="big">${pc(p.net)}</p><p>de afluencia en la red frente al mismo día de las cinco semanas previas</p><div class="nums" style="margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr))"><div><b>${nf(p.A)}%</b><small>de estaciones en anomalía si el detector solo conoce feriados oficiales</small></div><div><b>${nf(p.B)}%</b><small>si también conoce las fechas culturales</small></div></div>`;
+  $('lt').textContent=p.net<0?'Donde más baja':'Donde más sube';L=cnt.filter(v=>B.st[v.i].m>5000).sort((a,b)=>p.net<0?a.v-b.v:b.v-a.v)}
+ else{const c=S.p==='C';$('tt').textContent=c?'En fechas del calendario cambia casi toda la red, menos el Centro':'En días ordinarios pesa el Centro';$('sub').textContent='Porcentaje de días en anomalía crítica por estación, con feriados oficiales';
+  $('body').innerHTML=`<p>${c?'A menos de 2 km del Zócalo la tasa media es de 10.6%; en el resto de la red, de 15.3%. Son días que se pueden planear con anticipación.':'A menos de 2 km del Zócalo la tasa media es de 2.2%; en el resto de la red, de 1.5%. Ahí hace más falta el monitoreo en tiempo real.'}</p>`;$('lt').textContent='Las más altas';L=cnt.sort((a,b)=>b.v-a.v)}
+ $('top10').innerHTML=L.slice(0,8).map(v=>{const s=B.st[v.i];return`<li><button data-i="${v.i}"><span class="ln" style="background:${LC[s.l]}">${s.l}</span><span>${esc(s.n)}</span><b>${v.t}</b></button></li>`}).join('')}
+
+function timeline(){
+ const v=$('tl'),W=v.clientWidth||700,H=210,P=S.k==='A'?B.pa:B.pb,l=38,x=i=>l+i/(N-1)*(W-l-6),y=p=>H-24-p/100*(H-44);let a='',c='';
+ P.forEach((p,i)=>{if(p>0){const s=`M${x(i).toFixed(1)} ${y(0)}V${y(p).toFixed(1)}`;B.tag[i]?c+=s:a+=s}});
+ let h=[0,50,100].map(p=>`<path d="M${l} ${y(p)}H${W}" stroke="${css('line')}"/><text x="${l-6}" y="${y(p)+4}" text-anchor="end">${p}%</text>`).join('');
+ for(let q=2022;q<2027;q++)h+=`<text x="${x(idx(q+'-01-01'))}" y="${H-5}">${q}</text>`;
+ h+=`<path d="${a}" stroke="${css('mut')}" stroke-width="1" opacity=".75"/><path d="${c}" stroke="${css('or')}" stroke-width="1.8"/>`;
+ if(S.m==='Dia'){const X=x(S.d);h+=`<path d="M${X-6} 2h12l-6 9z" fill="${css('ink')}"/><path d="M${X} 11V${y(0)}" stroke="${css('ink')}" stroke-dasharray="2 3"/>`}
+ v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.innerHTML=h;
+ $('ct').textContent=S.k==='A'?'Los picos se repiten cada año porque son fechas conocidas':'Al enseñarle las fechas, se borran los picos de Semana Santa';
+ $('cp').textContent=S.k==='A'?'Con feriados oficiales, el detector marca 8,905 anomalías críticas y 4,229 caen en fechas del calendario, sobre todo Jueves, Viernes y Sábado Santo.':'Las anomalías en fechas del calendario bajan de 4,229 a 1,338. Destaca la inauguración del Mundial, que ningún calendario de feriados incluye.'}
+
+function station(){
+ const s=B.st[S.e],q=es[S.e];$('en').innerHTML=`<span class="ln" style="background:${LC[s.l]};vertical-align:4px">${s.l}</span> ${esc(s.n)}`;$('es').textContent=`${nf(s.m)} entradas al día en promedio. En anomalía crítica: ${nf(s.c)}% de las fechas del calendario y ${nf(s.o)}% de los días ordinarios, con feriados oficiales.`;$('sel').value=S.e;
+ $('yrs').innerHTML=[2022,2023,2024,2025,2026].map(y=>`<button id="y${y}" data-y="${y}" aria-pressed="${y===S.y}">${y}</button>`).join('');
+ const v=$('sc');if(!q){v.innerHTML='';$('tip').textContent='Cargando la serie…';$('invb').innerHTML='';return}
+ const W=v.clientWidth||700,H=300,i0=idx(S.y+'-01-01'),i1=Math.min(N,idx(S.y+1+'-01-01')),e=S.k==='A'?q.a:q.b,hw=S.k==='A'?q.ha:q.hb,bit=S.k==='A'?1:2,l=58,n=i1-i0;
+ const mx=Math.max(...q.r.slice(i0,i1),...e.slice(i0,i1).map(z=>z+hw),1),x=i=>l+(i-i0)/(n-1)*(W-l-8),y=z=>H-26-z/mx*(H-42);
+ const st=[1,2,2.5,5,10].map(k=>k*10**Math.floor(Math.log10(mx/3))).find(k=>mx/k<=4)||mx;let h='';
+ for(let t=0;t<=mx;t+=st)h+=`<path d="M${l} ${y(t)}H${W}" stroke="${css('line')}"/><text x="${l-6}" y="${y(t)+4}" text-anchor="end">${nf(Math.round(t))}</text>`;
+ for(let m=0;m<12;m+=W<520?3:1){const i=idx(`${S.y}-${String(m+1).padStart(2,'0')}-01`);if(i<i1)h+=`<text x="${x(i)}" y="${H-6}">${fl(i,{month:'short'})}</text>`}
+ const E=[];for(let i=i0;i<i1;i++)E.push(i);
+ h+=`<path d="M${E.map(i=>x(i).toFixed(1)+' '+y(e[i]+hw).toFixed(1)).join('L')}L${E.slice().reverse().map(i=>x(i).toFixed(1)+' '+y(Math.max(0,e[i]-hw)).toFixed(1)).join('L')}Z" fill="${css('neg')}" opacity=".17"/>`;
+ let p='',up=1;E.forEach(i=>{if(q.f[i]==='4'){up=1;return}p+=(up?'M':'L')+x(i).toFixed(1)+' '+y(q.r[i]).toFixed(1);up=0});h+=`<path d="${p}" fill="none" stroke="${css('ink')}" stroke-width="1.4"/>`;
+ E.forEach(i=>{if(q.f[i]!=='4'&&(+q.f[i]&bit))h+=`<circle cx="${x(i).toFixed(1)}" cy="${y(q.r[i]).toFixed(1)}" r="4.5" fill="${css('or')}" stroke="${css('bg')}"/>`});
+ h+=`<path id="cur" stroke="${css('ink')}" stroke-dasharray="2 3"/>`;v.setAttribute('viewBox',`0 0 ${W} ${H}`);v.innerHTML=h;
+ const base='Línea: afluencia real. Banda azul: rango esperado aproximado. Puntos naranjas: anomalía crítica. Toca un día para verlo en el mapa.';$('tip').textContent=base;
+ const at=ev=>{const r=v.getBoundingClientRect();return Math.max(i0,Math.min(i1-1,i0+Math.round(((ev.clientX-r.left)*W/r.width-l)/(W-l-8)*(n-1))))};
+ v.onpointermove=ev=>{const i=at(ev);$('cur').setAttribute('d',`M${x(i)} 8V${H-26}`);$('tip').textContent=`${fl(i)}${B.tag[i]?' ('+B.tag[i]+')':''}: `+(q.f[i]==='4'?'cerrada':`${nf(q.r[i])} entradas, se esperaban ${nf(e[i])}`)};
+ v.onpointerleave=()=>{$('tip').textContent=base;$('cur')?.removeAttribute('d')};v.onclick=ev=>goDay(at(ev),true);
+ $('invb').innerHTML=q.q.length?`<h3 style="margin-top:18px">Casos investigados en esta estación</h3><ul id="inv">${q.q.sort((a,b)=>b[0]-a[0]).map(z=>`<li><button data-d="${z[0]}"><b>${fl(z[0],{day:'numeric',month:'short',year:'numeric'})}</b><br>${esc(z[1])}</button></li>`).join('')}</ul><small>La investigación usó una versión anterior del detector, así que algunos casos ya no aparecen como críticos.</small>`:''}
+
+function models(){const g=(id,a,m)=>$(id).innerHTML=a.map((r,i)=>`<div class="bar${i===0?' hi':''}"><span>${r[0]}</span><i style="width:${(r[1]/m*100).toFixed(1)}%"></i><b>${r[1].toFixed(3)}</b></div>`).join('');const a=AP[S.k];g('b1',a.t,.4);g('b2',a.o,.4);
+ $('b3').textContent=`Al azar se obtendría cerca de ${(+a.p/100).toFixed(3)}: en días ordinarios ningún modelo alcanza para alertar por estación.`;
+ $('mod').querySelector('h2').textContent=S.k==='A'?'Una tabla de fechas predice tan bien como el aprendizaje automático':'Con las fechas ya incluidas, queda poco por predecir';
+ $('mod').querySelector('p').textContent='Precisión promedio al ordenar estaciones y días por riesgo, uno a dos meses antes. Más alto es mejor. '+(S.k==='A'?'La diferencia entre la tabla y XGBoost no es significativa.':'El mejor modelo baja de 0.347 a 0.142.')}
+
+async function draw(){const t=++tick;press(['mDia','mFec','mPat'],'m'+S.m);['Dia','Fec','Pat'].forEach(m=>$('c'+m).hidden=S.m!==m);press(['kA','kB'],'k'+S.k);press(['zAll','zCen'],'z'+S.z);press(['pC','pO'],'p'+S.p);
+ $('dia').value=iso(S.d);$('ej').value=EJ.some(e=>idx(e[0])===S.d)?iso(S.d):'';$('fec').value=S.f;$('prev').disabled=S.d<=0;$('next').disabled=S.d>=N-1;timeline();station();models();save();
+ try{const y=+iso(S.d).slice(0,4);if(S.m==='Dia'&&!yr[y])yr[y]=await get(`dias/${y}.json`);if(t!==tick)return;const V=vals();drawMap(V);side(V);
+  if(!es[S.e]){Object.assign(es,await get(`lineas/${B.st[S.e].l}.json`));if(t===tick)station()}}
+ catch{if(t===tick){$('sub').textContent='No se pudieron cargar los datos. Vuelve a abrir la página.'}}}
+function goDay(d,up){S.d=Math.max(0,Math.min(N-1,d));S.m='Dia';draw();if(up)$('exp').scrollIntoView({block:'start'})}
+const goSt=i=>{S.e=i;draw()};
+
+$('mDia').onclick=()=>{S.m='Dia';draw()};$('mFec').onclick=()=>{S.m='Fec';draw()};$('mPat').onclick=()=>{S.m='Pat';draw()};
+$('pC').onclick=()=>{S.p='C';draw()};$('pO').onclick=()=>{S.p='O';draw()};$('kA').onclick=()=>{S.k='A';draw()};$('kB').onclick=()=>{S.k='B';draw()};
+$('zAll').onclick=()=>{S.z='All';draw()};$('zCen').onclick=()=>{S.z='Cen';draw()};$('prev').onclick=()=>goDay(S.d-1);$('next').onclick=()=>goDay(S.d+1);
+$('dia').onchange=e=>{if(e.target.value&&e.target.validity.valid)goDay(idx(e.target.value))};$('ej').onchange=e=>{if(e.target.value)goDay(idx(e.target.value))};$('fec').onchange=e=>{S.f=+e.target.value;draw()};$('sel').onchange=e=>goSt(+e.target.value);
+$('map').onclick=e=>{const i=e.target.dataset?.i;if(i!=null)goSt(+i)};$('top10').onclick=e=>{const b=e.target.closest('button');if(b)goSt(+b.dataset.i)};
+$('yrs').onclick=e=>{if(e.target.dataset.y){S.y=+e.target.dataset.y;station();$('y'+S.y).focus();save()}};$('invb').onclick=e=>{const b=e.target.closest('button');if(b){S.y=+iso(+b.dataset.d).slice(0,4);goDay(+b.dataset.d,true)}};
+$('tl').onclick=e=>{const r=$('tl').getBoundingClientRect(),i=Math.round(((e.clientX-r.left)-38)/(r.width-44)*(N-1)),P=S.k==='A'?B.pa:B.pb;let best=Math.max(0,Math.min(N-1,i));for(let j=Math.max(0,i-9);j<=Math.min(N-1,i+9);j++)if(P[j]>P[best])best=j;goDay(best,true)};
+const start=async s=>{if(s&&s.m)Object.assign(S,s);try{B=await get('base.json')}catch{$('tt').textContent='No se pudieron cargar los datos';return}N=B.tag.length;
+ $('ej').innerHTML='<option value="">Días para empezar</option>'+EJ.map(e=>`<option value="${e[0]}">${e[1]}</option>`).join('');$('fec').innerHTML=B.prof.map((p,i)=>`<option value="${i}">${esc(p.t)}</option>`).join('');
+ const g={};B.st.forEach((s,i)=>(g[s.l]??=[]).push([s.n,i]));$('sel').innerHTML=Object.entries(g).map(([l,a])=>`<optgroup label="Línea ${l}">${a.map(z=>`<option value="${z[1]}">${esc(z[0])}</option>`).join('')}</optgroup>`).join('');
+ await draw();let w=innerWidth;const ro=new ResizeObserver(()=>{if(innerWidth!==w){w=innerWidth;timeline();station()}});ro.observe(document.body)};
+start();
+}</script></body></html>
