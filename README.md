@@ -53,6 +53,7 @@ The first run fits about 4,700 Prophet models and trains the classifiers at each
 | `sensitivity.py` | Detector settings, causes, Moran's I, calibrated intervals |
 | `figs.py` | Figures 1–5 |
 | `eda.py` | `visor/eda.json`: data quality, distributions, month and weekday patterns, concentration and correlation between lines. Run after `fits.py` |
+| `outliers.py` | `visor/atipicos.json`: hierarchical clustering, DBSCAN, k nearest neighbours, LOF, Isolation Forest, Mahalanobis, robust z and IQR on 1,697 days and 163 stations. Run after `fits.py` and `spatial_techniques.py` |
 | `thesis_findings.py` | `visor/causas.json`: investigated causes, effect of each cause, Zócalo–Allende substitution and alert dates. Uses the result tables in `data/tt2026-b125/`. Run after `fits.py` |
 | `spatial_techniques.py` | `visor/espacial.json`: Moran and LISA with FDR, Gi*, kriging, IDW and KNN, Voronoi, k-means and Fuzzy C-Means, SKATER, Kulldorff scan and GWR over 163 stations |
 | `ts_models.py`, `ts_decomposition.py`, `ts_evaluation.py` | `visor/series.json`: MSTL, ADF and KPSS, ACF and PACF, PELT level shifts, and eight 90-day forecasting models for the network and 12 lines over 19 monthly origins. Run in that order, after `fits.py`; about 10 minutes on two cores |

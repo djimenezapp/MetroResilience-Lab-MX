@@ -83,7 +83,7 @@ for i in range(n):
     p=Polygon(V.vertices[V.regions[V.point_region[i]]]).intersection(hull); po.append([[round(a,2),round(b,2)] for a,b in p.exterior.coords]); ar.append(round(p.area,2))
 out['vo']={'p':po,'a':ar}; print('vor',sorted(zip(ar,names))[-5:],np.median(ar))
 # --- PCA, k-medias, Fuzzy C-Means
-FE=['o','c','vs','ld','fs','cv']; Z=((d[FE]-d[FE].mean())/d[FE].std()).values; pc=PCA(2).fit(Z); U=pc.transform(Z); sil={k:silhouette_score(Z,KMeans(k,n_init=50,random_state=42).fit_predict(Z)) for k in range(2,9)}; print('sil',{a:round(b,3) for a,b in sil.items()},pc.explained_variance_ratio_,dict(zip(FE,pc.components_.T.round(2).tolist())))
+FE=['o','c','vs','ld','fs','cv']; d.to_pickle(VIS.parent/'cache'/'station_traits.pkl'); Z=((d[FE]-d[FE].mean())/d[FE].std()).values; pc=PCA(2).fit(Z); U=pc.transform(Z); sil={k:silhouette_score(Z,KMeans(k,n_init=50,random_state=42).fit_predict(Z)) for k in range(2,9)}; print('sil',{a:round(b,3) for a,b in sil.items()},pc.explained_variance_ratio_,dict(zip(FE,pc.components_.T.round(2).tolist())))
 def fcm(Z,k,m=2):
     C=KMeans(k,n_init=50,random_state=42).fit(Z).cluster_centers_
     for _ in range(300):
