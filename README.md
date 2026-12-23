@@ -78,3 +78,7 @@ A critical anomaly is a statistical deviation, not a confirmed incident. The lis
 Ridership: Secretaría de Movilidad, [Afluencia diaria del Metro CDMX](https://datos.cdmx.gob.mx/dataset/afluencia-diaria-del-metro-cdmx), Portal de Datos Abiertos de la Ciudad de México.
 
 The original detector, alert list and manual investigation come from Trabajo Terminal 2026-B125, ESCOM-IPN. See `THIRD_PARTY_NOTICES.txt`.
+
+## Prospective monitoring
+
+`code/prospective_monitoring.py` re-estimates the explanatory model every month from October 2025 with earlier days only, scores each day one day ahead, and measures the share of the entries lost at closed stations that reappears at adjacent ones. `code/monitoring_benchmark.py` compares it with gradient boosting. Outputs: `results/prospective_monitoring.txt` and `results/monitoring_benchmark.txt`. Gradient boosting is more accurate (WAPE 5.4% against 6.3%); the explanatory model separates the causes.

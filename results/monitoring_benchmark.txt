@@ -1,0 +1,15 @@
+all CNS 6.25 [5.74 6.8 ] n 70504
+all XGBoost 5.44 [5.  5.9] n 70504
+all lastweek 10.36 [ 8.71 12.03] n 70504
+all median 10.2 [ 8.44 12.34] n 70504
+   CNS - XGBoost [0.57 1.1 ]
+ordinary CNS 5.89 [5.44 6.37] n 62412
+ordinary XGBoost 5.08 [4.7  5.47] n 62412
+ordinary lastweek 8.15 [7.06 9.39] n 62412
+ordinary median 7.6 [6.92 8.32] n 62412
+   CNS - XGBoost [0.59 1.07]
+calendar CNS 10.03 [ 7.64 14.46] n 8092
+calendar XGBoost 9.18 [ 7.24 13.08] n 8092
+calendar lastweek 33.43 [23.17 49.85] n 8092
+calendar median 37.33 [23.9 55. ] n 8092
+   CNS - XGBoost [-0.14  2.32]
