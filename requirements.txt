@@ -10,3 +10,5 @@ python-dateutil==2.9.0.post0
 pyarrow==27.0.0
 joblib==1.6.0
 matplotlib==3.11.2
+mgwr==2.2.1
+shapely==2.2.0
