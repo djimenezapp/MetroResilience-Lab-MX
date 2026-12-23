@@ -61,7 +61,7 @@ The first run fits about 4,700 Prophet models and trains the classifiers at each
 
 ## Interactive viewer
 
-`visor/` is a static page with a map of the 195 series, the daily timeline, each station's history, the model comparison and nine map views based on spatial techniques, a time-series section with decomposition, autocorrelation, level shifts and forecasts, and an interactive exploratory analysis. Everything is visible on a single page, ordered by CRISP-DM phase, with one map or chart per technique. To open it locally:
+`visor/` is a static page with a map of the 195 series, the daily timeline, each station's history, the model comparison and nine map views based on spatial techniques, a time-series section with decomposition, autocorrelation, level shifts and forecasts, and an interactive exploratory analysis. Everything is visible on a single page, ordered by CRISP-DM phase, with one map or chart per technique. It closes with the discussion, limitations, conclusions and recommendations. To open it locally:
 
 ```bash
 python -m http.server 8000 --directory visor
