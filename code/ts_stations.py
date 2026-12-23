@@ -14,6 +14,13 @@ for p in (ROOT/'visor'/'lineas').glob('*.json'): DAY.update(json.load(open(p)))
 IDX = pd.date_range('2022-01-01', periods=len(B['tag']))
 RAW = {i: pd.Series(DAY[str(i)]['r'], index=IDX, dtype=float) for i in range(len(NAMES))}
 OPEN = {i: pd.Series([c != '4' for c in DAY[str(i)]['f']], index=IDX) & (RAW[i] > 0) for i in RAW}
+# registros de prueba antes de una reapertura: hasta 60 días después de un cierre de 14 días o más,
+# con menos de 5% de lo que entra en las ocho semanas siguientes. Se tratan como cierre.
+TEST = {}
+for i in RAW:
+    shut = ~OPEN[i]; long = shut.rolling(14, min_periods=14).sum().eq(14).rolling(60, min_periods=1).max().astype(bool); TEST[i] = OPEN[i] & False
+    for _ in range(4):
+        nx = RAW[i].where(OPEN[i])[::-1].rolling(56, min_periods=7).median()[::-1].shift(-1); t = OPEN[i] & long & (RAW[i] < .05*nx); TEST[i] |= t; OPEN[i] = OPEN[i] & ~t
 def clean_station(y):
     i = y.name; y = np.log(y.where(OPEN[i].reindex(y.index)))
     y = y[y.first_valid_index():]

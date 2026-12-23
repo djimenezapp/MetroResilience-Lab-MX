@@ -1,37 +1,37 @@
-varianza dentro de estación {'nivel': 19.2, 'semana': 49.7, 'temporada': 1.6, 'calendario': 13.8, 'clima': -0.0, 'vecinas': 0.2, 'parcial': 0.1, 'pulso_red': 1.7, 'pulso_linea': 0.8, 'resto': 12.8} 100.0
-entre estaciones 78.0
-error 6.24
-calendario {'all_saints': -10.8, 'all_souls': -25.4, 'easter+0': -19.6, 'easter+1': -8.3, 'easter+2': -6.8, 'easter+3': -5.7, 'easter+4': -5.7, 'easter+5': -6.1, 'easter+6': -4.9, 'easter+7': -4.7, 'easter-1': -39.3, 'easter-2': -59.1, 'easter-3': -38.6, 'easter-4': -11.6, 'easter-5': -11.0, 'easter-6': -10.3, 'easter-7': -4.3, 'epiphany': -9.0, 'grito': -16.0, 'guadalupe': -13.7, 'jan2': -20.8, 'mothers_day': -16.5, 'nye': -34.4, 'off_01Año Nuevo': -66.9, 'off_02Día de la Constitución': -45.4, 'off_03Natalicio de Benito Juárez': -47.4, 'off_05Día del Trabajo': -40.5, 'off_09Día de la Independencia': -59.8, 'off_10Transmisión del Poder Ejecutivo Federal': -47.0, 'off_11Día de la Revolución': -45.1, 'off_12Navidad': -68.5, 'valentine': 2.0, 'womens_day': -5.0, 'world_cup': -32.5, 'xmas_eve': -31.1, 'year_end': -16.2, 'year_start': -1.8}
-clima [-0.4 -0.7 -3.8] vecinas red 30.2 parcial -11.0
-[(('2', 'Xola'), 76, 23), (('2', 'Allende'), 59, 155), (('2', 'Villa de Cortés'), 35, 38), (('2', 'Ermita'), 34, 38), (('2', 'Pino Suárez'), 23, 163)]
-[(('2', 'Pino Suárez'), 23, 163), (('2', 'Ermita'), 34, 38), (('2', 'Villa de Cortés'), 35, 38), (('2', 'Allende'), 59, 155), (('2', 'Xola'), 76, 23)]
-CV nivel+semana todo (65.5, 10.1) calendario (11.1, 30.8) ordinarios (79.7, 8.1)
-CV observables todo (81.5, 7.5) calendario (79.3, 11.8) ordinarios (82.0, 7.0)
-CV con pulsos todo (84.5, 6.7) calendario (87.9, 9.4) ordinarios (83.6, 6.4)
-placebo 0 días 529 efecto mediano 32.5 Allende 61.5
-placebo 28 días 667 efecto mediano 0.9 Allende -1.2
-placebo 56 días 745 efecto mediano -0.7 Allende -1.4
-placebo 84 días 738 efecto mediano -1.0 Allende -5.3
-placebo 112 días 684 efecto mediano -0.5 Allende -2.5
+varianza dentro de estación {'nivel': 17.7, 'semana': 54.3, 'temporada': 1.7, 'calendario': 14.9, 'clima': -0.0, 'vecinas': 0.1, 'parcial': 0.0, 'pulso_red': 1.5, 'pulso_linea': 0.6, 'resto': 9.2} 100.0
+entre estaciones 79.3
+error 6.07
+calendario {'all_saints': -12.9, 'all_saints|we': -2.9, 'all_souls': -37.9, 'all_souls|we': -12.5, 'easter+0': -18.9, 'easter+1': -8.6, 'easter+2': -6.9, 'easter+3': -6.0, 'easter+4': -6.0, 'easter+5': -6.3, 'easter+6': -4.4, 'easter+7': -4.1, 'easter-1': -38.9, 'easter-2': -59.1, 'easter-3': -38.8, 'easter-4': -12.0, 'easter-5': -11.4, 'easter-6': -10.6, 'easter-7': -3.6, 'epiphany': -9.0, 'epiphany|we': -10.3, 'grito': -16.9, 'grito|we': -13.7, 'guadalupe': -13.7, 'jan2': -23.5, 'jan2|we': -0.2, 'mothers_day': -17.4, 'mothers_day|we': -14.9, 'nye': -40.0, 'nye|we': -26.5, 'off_01Año Nuevo': -74.0, 'off_01Año Nuevo|we': -45.0, 'off_02Día de la Constitución': -45.6, 'off_03Natalicio de Benito Juárez': -47.3, 'off_05Día del Trabajo': -44.4, 'off_05Día del Trabajo|we': 2.9, 'off_09Día de la Independencia': -62.5, 'off_09Día de la Independencia|we': -43.1, 'off_10Transmisión del Poder Ejecutivo Federal': -47.0, 'off_11Día de la Revolución': -45.4, 'off_12Navidad': -72.5, 'off_12Navidad|we': -43.5, 'valentine': 1.7, 'valentine|we': 2.9, 'womens_day': -3.5, 'womens_day|we': -7.1, 'world_cup': -32.6, 'xmas_eve': -36.7, 'xmas_eve|we': -18.9, 'year_end': -19.8, 'year_end|we': -6.0, 'year_start': -1.6, 'year_start|we': -2.2}
+clima [-0.5 -0.5 -4.7] vecinas red 32.3 parcial -8.1
+[(('2', 'Xola'), 77, 23), (('2', 'Allende'), 59, 155), (('2', 'Ermita'), 35, 38), (('2', 'Villa de Cortés'), 35, 38), (('2', 'Pino Suárez'), 23, 163)]
+[(('2', 'Pino Suárez'), 23, 163), (('2', 'Villa de Cortés'), 35, 38), (('2', 'Ermita'), 35, 38), (('2', 'Allende'), 59, 155), (('2', 'Xola'), 77, 23)]
+CV nivel+semana todo (68.3, 10.0) calendario (11.6, 30.7) ordinarios (84.6, 7.9)
+CV observables todo (86.2, 7.2) calendario (84.5, 10.8) ordinarios (86.7, 6.9)
+CV con pulsos todo (88.4, 6.5) calendario (89.3, 8.9) ordinarios (88.1, 6.3)
+placebo 0 días 511 efecto mediano 34.0 Allende 61.4
+placebo 28 días 587 efecto mediano 0.2 Allende -1.0
+placebo 56 días 665 efecto mediano -0.3 Allende -1.3
+placebo 84 días 658 efecto mediano -0.3 Allende -5.3
+placebo 112 días 604 efecto mediano -0.1 Allende -2.4
 8905 8846
 cal          False  True   All
 top                           
-calendario       1  4060  4061
-nivel           90    19   109
-parcial          3     1     4
-pulso_linea    110     3   113
-pulso_red      487    30   517
-resto         3515   424  3939
-temporada       23     1    24
-vecinas         77     2    79
+calendario       2  4134  4136
+nivel           93    18   111
+parcial          2     0     2
+pulso_linea    106     4   110
+pulso_red      482     2   484
+resto         3518   378  3896
+temporada       24     1    25
+vecinas         79     3    82
 All           4306  4540  8846
-peso medio [ 3.4  4.4 36.1  0.1  0.7  0.1  9.3  5.1 40.8] ['nivel', 'temporada', 'calendario', 'clima', 'vecinas', 'parcial', 'pulso_red', 'pulso_linea', 'resto']
-easter-2 R2 0.34 b(fin de semana, distancia, tamaño) [ 0.158  0.075 -0.018] t [ 9.9  4.7 -1.2] rango [-70. -59. -38.]
-off_12Navidad R2 0.42 b(fin de semana, distancia, tamaño) [0.116 0.054 0.01 ] t [11.8  5.4  1.1] rango [-75. -68. -59.]
-off_02Día de la Constitución R2 0.7 b(fin de semana, distancia, tamaño) [0.186 0.032 0.016] t [20.5  3.5  2. ] rango [-59. -46. -17.]
-xmas_eve R2 0.13 b(fin de semana, distancia, tamaño) [ 0.038  0.015 -0.006] t [ 5.2  2.  -0.9] rango [-41. -30. -20.]
-world_cup R2 -inf b(fin de semana, distancia, tamaño) [0. 0. 0.] t [0.1 0.2 0.8] rango [-32. -32. -32.]
-anomalías locales 3939 alzas 58 en ordinarios: alzas 60
+peso medio [ 3.4  4.5 38.6  0.1  0.7  0.1  7.5  4.9 40.3] ['nivel', 'temporada', 'calendario', 'clima', 'vecinas', 'parcial', 'pulso_red', 'pulso_linea', 'resto']
+easter-2 R2 0.35 b(fin de semana, distancia, tamaño) [ 0.162  0.081 -0.017] t [10.1  5.  -1.2] rango [-70. -59. -38.]
+off_12Navidad R2 0.55 b(fin de semana, distancia, tamaño) [0.268 0.119 0.022] t [15.3  6.7  1.4] rango [-84. -73. -53.]
+off_02Día de la Constitución R2 0.8 b(fin de semana, distancia, tamaño) [0.203 0.01  0.013] t [25.6  1.3  1.8] rango [-61. -46. -18.]
+xmas_eve R2 0.39 b(fin de semana, distancia, tamaño) [ 0.125  0.043 -0.004] t [11.1  3.8 -0.4] rango [-53. -37. -17.]
+world_cup R2 1.0 b(fin de semana, distancia, tamaño) [-0. -0. -0.] t [-inf -inf -inf] rango [-33. -33. -33.]
+anomalías locales 3896 alzas 59 en ordinarios: alzas 60
 concentración 21 [(('9', 'Ciudad Deportiva'), 52), (('2', 'Zócalo/Tenochtitlan'), 49), (('8', 'Bellas Artes'), 43), (('4', 'Santa Anita'), 41), (('2', 'Allende'), 38), (('8', 'Iztapalapa'), 38), (('9', 'Jamaica'), 38), (('2', 'Bellas Artes'), 37), (('8', 'San Juan de Letrán'), 37), (('2', 'Revolución'), 36), (('6', 'Lindavista'), 35), (('2', 'Hidalgo'), 34)]
-con otra local en estación contigua el mismo día 18 seguida del día anterior 16
-más sin explicar [(('12', 'Tláhuac'), 0.68), (('12', 'Tezonco'), 0.57), (('12', 'Olivos'), 0.49), (('12', 'Nopalera'), 0.45), (('12', 'Zapotitlán'), 0.44), (('2', 'Zócalo/Tenochtitlan'), 0.33), (('9', 'Ciudad Deportiva'), 0.32), (('12', 'Tlaltenco'), 0.32), (('9', 'Velódromo'), 0.27), (('3', 'Balderas'), 0.26), (('2', 'Allende'), 0.22), (('2', 'Bellas Artes'), 0.2)]
+con otra local en estación contigua el mismo día 17 seguida del día anterior 15
+más sin explicar [(('2', 'Zócalo/Tenochtitlan'), 0.33), (('9', 'Ciudad Deportiva'), 0.32), (('9', 'Velódromo'), 0.27), (('3', 'Balderas'), 0.26), (('2', 'Allende'), 0.22), (('2', 'Bellas Artes'), 0.2), (('1', 'Pino Suárez'), 0.2), (('7', 'Constituyentes'), 0.18), (('2', 'Pino Suárez'), 0.18), (('3', 'Copilco'), 0.17), (('9', 'Chabacano'), 0.17), (('7', 'San Joaquín'), 0.16)]

@@ -22,7 +22,7 @@ Un efecto $e$ se lee como un cambio de $100\,(\exp(e)-1)$ por ciento.
 \begin{equation}
 \mu_i(t)=\mu_i+\sum_{j} a_{ij}\,B_j(t)+\sum_{m} b_{im}\,\mathbf{1}\{t\ge\tau_{im}\}
 \end{equation}
-\paragraph{Operación parcial.} Un día abierto junto a un cierre suele tener servicio incompleto. Resultado: $\pi$ equivale a $-$11.0\%.
+\paragraph{Operación parcial.} Un día abierto junto a un cierre suele tener servicio incompleto. Resultado: $\pi$ equivale a $-$8.1\%.
 \begin{equation}
 P_{it}=1 \;\text{ si } i \text{ cerró el día } t-1 \text{ o } t+1
 \end{equation}
@@ -40,18 +40,18 @@ h(t)=\sum_{r=1}^{8}\left[\alpha_r\sin(\omega_r t)+\beta_r\cos(\omega_r t)\right]
 \begin{equation}
 \omega_r=\frac{2\pi r}{365.25}
 \end{equation}
-\paragraph{Calendario.} $m_k$ es el efecto de la fecha $k$ en la red y $\bar r_{ik}$ el promedio observado en la estación. Con pocos años de datos ($n_{ik}$ chica), la estación se acerca al efecto de la red. En un día ordinario, $c$ vale cero.
+\paragraph{Calendario.} $m_k$ es el efecto de la fecha $k$ en la red y $\bar r_{ik}$ el promedio observado en la estación. Con pocos años de datos ($n_{ik}$ chica), la estación se acerca al efecto de la red. En un día ordinario, $c$ vale cero. Las fechas fijas llevan un efecto entre semana y otro en fin de semana.
 \begin{equation}
 c_{ik}=m_k+\rho_{ik}\left(\bar r_{ik}-m_k\right)
 \end{equation}
 \begin{equation}
 \rho_{ik}=\frac{\sigma_{b,k}^{2}}{\sigma_{b,k}^{2}+\sigma_{w,k}^{2}/n_{ik}}
 \end{equation}
-\paragraph{Clima y sismos.} $R$ es la lluvia en mm y $Q$ marca los sismos del 19 y 22 de septiembre de 2022. Resultado: $-$0.4\%, $-$0.7\% y $-$3.8\%.
+\paragraph{Clima y sismos.} $R$ es la lluvia en mm y $Q$ marca los sismos del 19 y 22 de septiembre de 2022. Resultado: $-$0.5\%, $-$0.5\% y $-$4.7\%; ninguno se distingue de cero.
 \begin{equation}
 w_t=\theta_1\mathbf{1}\{10\le R_t<20\}+\theta_2\mathbf{1}\{R_t\ge 20\}+\theta_3 Q_t
 \end{equation}
-\paragraph{Cierre de una vecina.} $\mathcal{N}(i)$ son las estaciones contiguas en la misma línea. Cuentan los cierres de hasta 60 días y se omiten los días de operación parcial. Resultado: $\delta$ equivale a +30.2\% en la red y a +59\% en Allende.
+\paragraph{Cierre de una vecina.} $\mathcal{N}(i)$ son las estaciones contiguas en la misma línea. Cuentan los cierres de hasta 60 días y se omiten los días de operación parcial. Resultado: $\delta$ equivale a +32.3\% en la red y a +59\% en Allende.
 \begin{equation}
 V_{it}=\mathbf{1}\{\exists\, j\in\mathcal{N}(i):\ j \text{ cerrada en } t\}
 \end{equation}
@@ -70,7 +70,7 @@ g_{it}=\operatorname{med}_{j\ne i}\,u_{jt}
 \begin{equation}
 \hat\beta^{(q)}=\arg\min_{\beta}\ \sum_{i,t}\left(\psi\!\left(r^{(-q)}_{it}\right)-x^{\top}_{it}\beta\right)^2+\beta^{\top}\Lambda_q\,\beta
 \end{equation}
-\paragraph{Cuánto explica cada parte.} Covarianza y varianza se miden dentro de cada estación. De aquí salen 67, 1, 19 y 13\%.
+\paragraph{Cuánto explica cada parte.} Covarianza y varianza se miden dentro de cada estación. De aquí salen 72, 1, 18 y 9\%.
 \begin{equation}
 \phi_q=\frac{\operatorname{Cov}\left(q_{it},\ \log Y_{it}\right)}{\operatorname{Var}\left(\log Y_{it}\right)},\qquad \sum_q\phi_q=1
 \end{equation}
@@ -81,28 +81,42 @@ g_{it}=\operatorname{med}_{j\ne i}\,u_{jt}
 \begin{equation}
 q^{*}_{it}=\arg\max_{q}\ \operatorname{sgn}\left(\Delta y_{it}\right)\Delta q_{it}
 \end{equation}
-\paragraph{Validación.} $y$ es $\log Y$ y $\mathcal{T}$ son semanas completas fuera de la estimación, en diez grupos. Resultado: 0.815 sin impulsos y 0.845 con impulsos.
+\paragraph{Validación.} $y$ es $\log Y$ y $\mathcal{T}$ son semanas completas fuera de la estimación, en diez grupos. Resultado: 0.862 sin impulsos y 0.884 con impulsos.
 \begin{equation}
 R^2=1-\frac{\sum_{(i,t)\in\mathcal{T}}\left(y_{it}-\hat y_{it}\right)^2}{\sum_{(i,t)\in\mathcal{T}}\left(y_{it}-\bar y_i\right)^2}
 \end{equation}
-\paragraph{Prueba placebo.} Los mismos cierres se mueven $h$ días. Resultado: +32.5\% con $h=0$ y entre $-$1.0 y +0.9\% con $h=28$, 56, 84 y 112.
+\paragraph{Prueba placebo.} Los mismos cierres se mueven $h$ días. Resultado: +34.0\% con $h=0$ y entre $-$0.3 y +0.2\% con $h=28$, 56, 84 y 112.
 \begin{equation}
 \delta(h)=\operatorname{med}\left\{r_{it}: V_{i,t-h}=1\right\}
 \end{equation}
-\paragraph{Por qué responden distinto.} $x$ es la razón de entradas de fin de semana a entre semana, $D$ la distancia al Zócalo y $M$ la afluencia media. $R^2$ de 0.70 en el feriado de febrero y 0.34 en Viernes Santo.
+\paragraph{Por qué responden distinto.} $x$ es la razón de entradas de fin de semana a entre semana, $D$ la distancia al Zócalo y $M$ la afluencia media. $R^2$ de 0.80 en el feriado de febrero y 0.35 en Viernes Santo.
 \begin{equation}
 c_{ik}=\gamma_{0k}+\gamma_{1k}\,x_i+\gamma_{2k}\log(1+D_i)+\gamma_{3k}\log M_i+\eta_{ik}
 \end{equation}
 \section{Resultados}
 \begin{center}\begin{tabular}{llr}\toprule Nivel & Término & $\phi_q$ (\%)\\\midrule
-Ciudad & Semana $s$ & 49.7\\ & Calendario $c$ & 13.8\\ & Impulso de la red $g$ & 1.7\\ & Temporada $h$ & 1.6\\ & Clima y sismos $w$ & 0.0\\
-Red & Impulso de la línea $\lambda$ & 0.8\\ & Cierre de una vecina $\delta V$ & 0.2\\
-Estación & Nivel $\mu$ & 19.2\\ & Operación parcial $\pi P$ & 0.1\\
-Sin explicar & Residuo $\varepsilon$ & 12.8\\\bottomrule\end{tabular}\end{center}
-La suma difiere de 100 por redondeo.
+Ciudad & Semana $s$ & 54.3\\ & Calendario $c$ & 14.9\\ & Impulso de la red $g$ & 1.5\\ & Temporada $h$ & 1.7\\ & Clima y sismos $w$ & 0.0\\
+Red & Impulso de la línea $\lambda$ & 0.6\\ & Cierre de una vecina $\delta V$ & 0.1\\
+Estación & Nivel $\mu$ & 17.7\\ & Operación parcial $\pi P$ & 0.0\\
+Sin explicar & Residuo $\varepsilon$ & 9.2\\\bottomrule\end{tabular}\end{center}
+\section{Pruebas del modelo}
+\begin{center}\small\begin{tabular}{p{3.3cm}p{8.4cm}l}\toprule Prueba & Resultado & Conclusión\\\midrule
+Linealidad & RESET: $\Delta R^2=0.0001$. Box-Cox sugiere una potencia de $-0.03$ & Cumple\\
+Aditividad & Tukey, semana por calendario: de 20.5\,\% a 0.3\,\% del residuo & Corregido\\
+Colinealidad, variables & VIF máximo de 1.01; número de condición de 1.1 & Cumple\\
+Colinealidad, diseño & VIF de 348 entre temporada y nudos del nivel & Con reserva\\
+Dependencia temporal & Durbin-Watson de 1.51; $r_1=0.25$; Ljung-Box rechaza en 195 de 195 & No cumple\\
+Homocedasticidad & Breusch-Pagan rechaza en 167 de 195 & No cumple\\
+Normalidad & Jarque-Bera rechaza en 195 de 195; 5.3\,\% de los días pasa de $3\sigma$ & No cumple\\
+Estacionariedad & ADF rechaza raíz unitaria en 195; KPSS no rechaza en ninguna & Cumple\\
+Correlación espacial & Media de 0.00; 0.09 entre contiguas & Con reserva\\
+Ruido blanco & Planitud espectral de 0.89; señal a ruido de 9.3 & Con reserva\\
+Estabilidad & Correlación de 0.91 entre los efectos de las dos mitades & Cumple\\
+Significancia & Lluvia y sismos no se distinguen de cero & Con reserva\\\bottomrule\end{tabular}\end{center}
+Como hay dependencia, varianza desigual y colas pesadas, los intervalos de confianza se calculan con navaja por bloques de semanas completas, y no con la fórmula de mínimos cuadrados. Se excluyen 47 registros de prueba de la Línea 12, previos a su reapertura.
 \section{Un ejemplo con números}
-Allende, 3 de abril de 2026: nivel, semana, temporada, Viernes Santo, clima, impulso de la red e impulso de la línea. No hubo operación parcial ni cierre de una vecina, así que esos factores valen 1. Hubo 9,898 entradas; el residuo es de $-$1.8\%.
+Allende, 3 de abril de 2026: nivel, semana, temporada, Viernes Santo, clima, impulso de la red e impulso de la línea. No hubo operación parcial ni cierre de una vecina, así que esos factores valen 1. Hubo 9,898 entradas; el residuo es de $-$1.9\%.
 \begin{equation}
-\hat Y = 21{,}483\times 1.113\times 1.011\times 0.437\times 1.000\times 0.985\times 0.969 \approx 10{,}077
+\hat Y = 21{,}354\times 1.113\times 1.015\times 0.438\times 1.000\times 0.985\times 0.969 \approx 10{,}087
 \end{equation}
 \end{document}

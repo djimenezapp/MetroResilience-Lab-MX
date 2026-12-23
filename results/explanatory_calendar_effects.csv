@@ -1,38 +1,54 @@
 date_effect,percent_change
-all_saints,-10.8
-all_souls,-25.4
-easter+0,-19.6
-easter+1,-8.3
-easter+2,-6.8
-easter+3,-5.7
-easter+4,-5.7
-easter+5,-6.1
-easter+6,-4.9
-easter+7,-4.7
-easter-1,-39.3
+all_saints,-12.9
+all_saints|we,-2.9
+all_souls,-37.9
+all_souls|we,-12.5
+easter+0,-18.9
+easter+1,-8.6
+easter+2,-6.9
+easter+3,-6.0
+easter+4,-6.0
+easter+5,-6.3
+easter+6,-4.4
+easter+7,-4.1
+easter-1,-38.9
 easter-2,-59.1
-easter-3,-38.6
-easter-4,-11.6
-easter-5,-11.0
-easter-6,-10.3
-easter-7,-4.3
+easter-3,-38.8
+easter-4,-12.0
+easter-5,-11.4
+easter-6,-10.6
+easter-7,-3.6
 epiphany,-9.0
-grito,-16.0
+epiphany|we,-10.3
+grito,-16.9
+grito|we,-13.7
 guadalupe,-13.7
-jan2,-20.8
-mothers_day,-16.5
-nye,-34.4
-off_01Año Nuevo,-66.9
-off_02Día de la Constitución,-45.4
-off_03Natalicio de Benito Juárez,-47.4
-off_05Día del Trabajo,-40.5
-off_09Día de la Independencia,-59.8
+jan2,-23.5
+jan2|we,-0.2
+mothers_day,-17.4
+mothers_day|we,-14.9
+nye,-40.0
+nye|we,-26.5
+off_01Año Nuevo,-74.0
+off_01Año Nuevo|we,-45.0
+off_02Día de la Constitución,-45.6
+off_03Natalicio de Benito Juárez,-47.3
+off_05Día del Trabajo,-44.4
+off_05Día del Trabajo|we,2.9
+off_09Día de la Independencia,-62.5
+off_09Día de la Independencia|we,-43.1
 off_10Transmisión del Poder Ejecutivo Federal,-47.0
-off_11Día de la Revolución,-45.1
-off_12Navidad,-68.5
-valentine,2.0
-womens_day,-5.0
-world_cup,-32.5
-xmas_eve,-31.1
-year_end,-16.2
-year_start,-1.8
+off_11Día de la Revolución,-45.4
+off_12Navidad,-72.5
+off_12Navidad|we,-43.5
+valentine,1.7
+valentine|we,2.9
+womens_day,-3.5
+womens_day|we,-7.1
+world_cup,-32.6
+xmas_eve,-36.7
+xmas_eve|we,-18.9
+year_end,-19.8
+year_end|we,-6.0
+year_start,-1.6
+year_start|we,-2.2

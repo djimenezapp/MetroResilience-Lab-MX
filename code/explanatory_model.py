@@ -22,6 +22,9 @@ for y in range(2022, 2027):
     for d in (26, 27, 28, 29, 30): tag.setdefault(pd.Timestamp(y, 12, d), 'year_end')
     for d in (3, 4, 5): tag.setdefault(pd.Timestamp(y, 1, d), 'year_start')
 tag[pd.Timestamp('2026-06-11')] = 'world_cup'
+# un feriado de fecha fija pega distinto si cae en fin de semana: lleva su propio efecto
+FIX = {'off_12Navidad', 'off_01Año Nuevo', 'off_05Día del Trabajo', 'off_09Día de la Independencia', 'xmas_eve', 'nye', 'all_saints', 'all_souls', 'mothers_day', 'guadalupe', 'jan2', 'year_end', 'year_start', 'grito', 'epiphany', 'valentine', 'womens_day'}
+if '--v1' not in sys.argv: tag = {d: (k+'|we' if k in FIX and d.dayofweek >= 5 else k) for d, k in tag.items()}
 KT = pd.Series(IDX).map(tag); KS = sorted(KT.dropna().unique()); KI = KT.map({k: j for j, k in enumerate(KS)}).fillna(-1).astype(int).values
 rain = pd.read_csv(DATA/'events'/'rain_open-meteo_daily.csv', parse_dates=['fecha']).set_index('fecha').mm.reindex(IDX).fillna(0).values
 quake = np.isin(IDX, pd.to_datetime(['2022-09-19', '2022-09-22']))
@@ -49,7 +52,7 @@ for k, v in CP.items():
 for i in range(n):
     for t in range(1, T):
         if O[i, t] and runs[i, t-1] >= 14: STEP[i].append(t)
-tt = np.arange(T); KN = np.arange(0, T+90, 90); SP = np.maximum(0, 1-np.abs(tt[:, None]-KN[None])/90)
+tt = np.arange(T); KD = int(next((a[3:] for a in sys.argv if a.startswith('kd=')), 90)); KN = np.arange(0, T+KD, KD); SP = np.maximum(0, 1-np.abs(tt[:, None]-KN[None])/KD)
 H = lambda K: np.column_stack([f(2*np.pi*k*tt/365.25) for k in range(1, K+1) for f in (np.sin, np.cos)]); H8, H3 = H(8), H(3)
 DW = np.column_stack([(DOW == d).astype(float) for d in range(7)])-1/7
 def clip(r):
@@ -85,6 +88,9 @@ def fit(use, near, it=6, pulses=True):
             wi = np.nanmean(np.nanvar(e, axis=1, ddof=1)[c_n > 1]) if (c_n > 1).any() else np.inf
             be = max(np.nanvar(mi[c_n > 0])-wi/max(c_n.mean(), 1), 0) if np.isfinite(wi) else 0
             sh = be/(be+wi/np.maximum(c_n, 1)) if be > 0 else 0; eff[:, k] = mu+sh*(mi-mu)*(c_n > 0); net[k] = mu; c[:, d] = eff[:, [k]]
+        pair = [(KS.index(k[:-3]), j) for j, k in enumerate(KS) if k.endswith('|we') and k[:-3] in KS]; gap = [net[b]-net[a] for a, b in pair if net[a] and net[b]]
+        for a, b in pair:   # sin datos de esa combinación: se usa el efecto entre semana más la diferencia típica
+            if net[b] == 0 and net[a] and gap: net[b] = net[a]+np.median(gap); eff[:, b] = eff[:, a]+np.median(gap); c[:, KI == b] = eff[:, [b]]
         C['calendario'] = c
         r = clip(Z-tot(('clima', 'vecinas', 'parcial'))); f = np.isfinite(r)
         w = np.nan_to_num(np.nanmean(r, axis=0)); X1 = np.column_stack([np.ones(T), (rain >= 10) & (rain < 20), rain >= 20, quake]).astype(float); bc = np.linalg.lstsq(X1, w, rcond=None)[0]; C['clima'] = np.tile(X1[:, 1:]@bc[1:], (n, 1))
@@ -138,6 +144,6 @@ if __name__ == '__main__':
     pn = np.nan_to_num(np.nanmedian(Y-sum(C[k] for k in C if not k.startswith('pulso')), axis=0)); Rn = Y-sum(C[k] for k in C if not k.startswith('pulso'))-pn
     J = dict(k=KS, tag=KI.tolist(), net=r3(pn), lin={l: r3(np.nan_to_num(np.nanmedian(Rn[LINE == l], axis=0))) for l in dict.fromkeys(LINE)}, clima=r3(C['clima'][0]),
              s=[dict(n=r3(C['nivel'][i][::7]), w=r3([C['semana'][i][np.where(DOW == d)[0][0]] for d in range(7)]), t=r3(np.interp(np.arange(0, 366, 7), np.arange(366), C['temporada'][i][:366])), c=r3(I['efecto'][i]), v=round(float(I['vecinas'][i]), 3), d=np.where((C['vecinas'][i] != 0))[0].tolist(),
-                     p=np.where(C['parcial'][i] != 0)[0].tolist(), x=round(float(wk[i]), 3), sd=round(float(e2[i]), 3)) for i in range(n)], par=round(float(I['parcial']), 3), share={k: round(float(v), 1) for k, v in share.items()}, top=A.top.value_counts().to_dict(), topo=A[~A.cal].top.value_counts().to_dict(), na=len(A))
+                     p=np.where(C['parcial'][i] != 0)[0].tolist(), x=round(float(wk[i]), 3), sd=round(float(1.4826*np.nanmedian(np.abs(E[i]))), 3)) for i in range(n)], par=round(float(I['parcial']), 3), share={k: round(float(v), 1) for k, v in share.items()}, top=A.top.value_counts().to_dict(), topo=A[~A.cal].top.value_counts().to_dict(), na=len(A))
     json.dump(J, open(ROOT/'visor'/'modelo.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     pd.DataFrame({'date_effect': KS, 'percent_change': [round(100*(np.exp(I['calendario'][k])-1), 1) for k in KS]}).to_csv(RES/'explanatory_calendar_effects.csv', index=False)
