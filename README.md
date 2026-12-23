@@ -82,3 +82,5 @@ The original detector, alert list and manual investigation come from Trabajo Ter
 ## Prospective monitoring
 
 `code/prospective_monitoring.py` re-estimates the explanatory model every month from October 2025 with earlier days only, scores each day one day ahead, and measures the share of the entries lost at closed stations that reappears at adjacent ones. `code/monitoring_benchmark.py` compares it with gradient boosting. Outputs: `results/prospective_monitoring.txt` and `results/monitoring_benchmark.txt`. Gradient boosting is more accurate (WAPE 5.4% against 6.3%); the explanatory model separates the causes.
+
+`code/robustness_planning.py` repeats the closure results without Zócalo, traces the lost entries by distance and compares closure windows (`results/robustness_planning.txt`).
