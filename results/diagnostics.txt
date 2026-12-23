@@ -1,36 +1,36 @@
-N 314920 media residuo -0.002 sd 0.111 MAD-sd 0.059
+N 314920 media residuo -0.002 sd 0.11 MAD-sd 0.057
 
 # LINEALIDAD
-RESET F 60.1 R2 0.9015 -> 0.9016 pendiente 0.993
-RESET por estación: falla 125 mejora de R2 > 0.01 en 2
-pendiente log(sd) ~ log(nivel) 1.03 +- 0.08 potencia Box-Cox sugerida -0.03
-no aditividad de Tukey (semana x calendario): coef 0.08 R2 del residuo 0.003
-   off_12Navidad {'entre semana': (-1.2, ['2023-Mon', '2024-Wed', '2025-Thu'])}
-   off_01Año Nuevo {'entre semana': (-0.3, ['2024-Mon', '2025-Wed', '2026-Thu'])}
+RESET F 90.1 R2 0.9038 -> 0.9039 pendiente 0.993
+RESET por estación: falla 116 mejora de R2 > 0.01 en 2
+pendiente log(sd) ~ log(nivel) 1.02 +- 0.08 potencia Box-Cox sugerida -0.02
+no aditividad de Tukey (semana x calendario): coef 0.07 R2 del residuo 0.002
+   off_12Navidad {'entre semana': (-0.7, ['2023-Mon', '2024-Wed', '2025-Thu'])}
+   off_01Año Nuevo {'entre semana': (0.2, ['2024-Mon', '2025-Wed', '2026-Thu'])}
    off_05Día del Trabajo {'entre semana': (0.5, ['2023-Mon', '2024-Wed', '2025-Thu', '2026-Fri'])}
-   off_09Día de la Independencia {'entre semana': (-1.1, ['2022-Fri', '2024-Mon', '2025-Tue', '2026-Wed'])}
-   xmas_eve {'entre semana': (-0.2, ['2024-Tue', '2025-Wed'])}
-   nye {'entre semana': (-0.3, ['2024-Tue', '2025-Wed'])}
-   all_souls {'entre semana': (-0.5, ['2022-Wed', '2023-Thu'])}
+   off_09Día de la Independencia {'entre semana': (-1.2, ['2022-Fri', '2024-Mon', '2025-Tue', '2026-Wed'])}
+   xmas_eve {'entre semana': (0.3, ['2024-Tue', '2025-Wed'])}
+   nye {'entre semana': (0.1, ['2024-Tue', '2025-Wed'])}
+   all_souls {'entre semana': (-0.6, ['2022-Wed', '2023-Thu'])}
    mothers_day {'entre semana': (-0.3, ['2022-Tue', '2023-Wed', '2024-Fri'])}
-   guadalupe {'entre semana': (0.1, ['2022-Mon', '2023-Tue', '2024-Thu', '2025-Fri'])}
-   jan2 {'entre semana': (1.6, ['2023-Mon', '2024-Tue', '2025-Thu', '2026-Fri'])}
-   year_end {'entre semana': (1.0, ['2022-Fri', '2022-Mon', '2022-Thu', '2022-Tue', '2022-Wed', '2023-Fri', '2023-Thu', '2023-Tue', '2023-Wed', '2024-Fri', '2024-Mon', '2024-Thu', '2025-Fri', '2025-Mon', '2025-Tue'])}
+   guadalupe {'entre semana': (0.2, ['2022-Mon', '2023-Tue', '2024-Thu', '2025-Fri'])}
+   jan2 {'entre semana': (2.1, ['2023-Mon', '2024-Tue', '2025-Thu', '2026-Fri'])}
+   year_end {'entre semana': (1.4, ['2022-Fri', '2022-Mon', '2022-Thu', '2022-Tue', '2022-Wed', '2023-Fri', '2023-Thu', '2023-Tue', '2023-Wed', '2024-Fri', '2024-Mon', '2024-Thu', '2025-Fri', '2025-Mon', '2025-Tue'])}
 
 # COLINEALIDAD
-VIF {'nivel': 1.0, 'semana': 1.01, 'temporada': 1.01, 'calendario': 1.0, 'clima': 1.01, 'vecinas': 1.0, 'parcial': 1.0, 'pulso_red': 1.0, 'pulso_linea': 1.0}
-número de condición 1.1
-             nivel  semana  temporada  calendario  clima  vecinas  parcial  pulso_red  pulso_linea
-nivel         1.00    0.00       0.01       -0.00  -0.03     0.01     0.00       0.00         0.01
-semana        0.00    1.00       0.00       -0.06   0.00    -0.00    -0.00       0.05        -0.01
-temporada     0.01    0.00       1.00       -0.01   0.08    -0.01    -0.00      -0.01         0.00
-calendario   -0.00   -0.06      -0.01        1.00  -0.02    -0.01     0.00       0.01         0.01
-clima        -0.03    0.00       0.08       -0.02   1.00    -0.01     0.00       0.01         0.01
-vecinas       0.01   -0.00      -0.01       -0.01  -0.01     1.00     0.01      -0.00        -0.02
-parcial       0.00   -0.00      -0.00        0.00   0.00     0.01     1.00      -0.00         0.03
-pulso_red     0.00    0.05      -0.01        0.01   0.01    -0.00    -0.00       1.00         0.02
-pulso_linea   0.01   -0.01       0.00        0.01   0.01    -0.02     0.03       0.02         1.00
-corr con residuo {'nivel': 0.006, 'semana': -0.024, 'temporada': 0.013, 'calendario': 0.015, 'clima': -0.0, 'vecinas': -0.013, 'parcial': 0.053, 'pulso_red': -0.003, 'pulso_linea': -0.121}
+VIF {'nivel': 1.0, 'semana': 1.08, 'temporada': 1.11, 'calendario': 1.01, 'escuelas': 1.19, 'vecinas': 1.0, 'parcial': 1.0, 'pulso_red': 1.01, 'pulso_linea': 1.0}
+número de condición 1.53
+             nivel  semana  temporada  calendario  escuelas  vecinas  parcial  pulso_red  pulso_linea
+nivel         1.00    0.00      -0.01       -0.00     -0.00     0.01     0.00       0.00         0.01
+semana        0.00    1.00       0.00       -0.05     -0.24    -0.00    -0.00       0.06        -0.01
+temporada    -0.01    0.00       1.00       -0.02      0.30    -0.01    -0.00      -0.02         0.01
+calendario   -0.00   -0.05      -0.02        1.00      0.10    -0.01    -0.00       0.00         0.01
+escuelas     -0.00   -0.24       0.30        0.10      1.00    -0.00     0.00       0.00         0.01
+vecinas       0.01   -0.00      -0.01       -0.01     -0.00     1.00     0.01      -0.00        -0.02
+parcial       0.00   -0.00      -0.00       -0.00      0.00     0.01     1.00      -0.00         0.03
+pulso_red     0.00    0.06      -0.02        0.00      0.00    -0.00    -0.00       1.00         0.02
+pulso_linea   0.01   -0.01       0.01        0.01      0.01    -0.02     0.03       0.02         1.00
+corr con residuo {'nivel': 0.007, 'semana': -0.025, 'temporada': 0.009, 'calendario': 0.014, 'escuelas': 0.018, 'vecinas': -0.013, 'parcial': 0.053, 'pulso_red': -0.002, 'pulso_linea': -0.122}
 VIF columnas de diseño {'nivel': 122.79, 'semana': 1.9, 'temporada': 348.46, 'calendario': 1.36}
   nudos cada 90 VIF máximo 342.6
   nudos cada 120 VIF máximo 160.2
@@ -38,105 +38,113 @@ VIF columnas de diseño {'nivel': 122.79, 'semana': 1.9, 'temporada': 348.46, 'c
   nudos cada 365 VIF máximo 3.4
 
 # DEPENDENCIA
-dw        1.508
-r1        0.246
-r7        0.161
+dw        1.539
+r1        0.221
+r7        0.150
 lb        0.000
 bp        0.000
 white     0.000
 bpg       0.000
 jb        0.000
-sk       -0.737
-ku       16.214
+sk       -0.767
+ku       16.686
 sw        0.000
 adf       0.000
 kpss      0.100
 arch      0.000
-out       0.053
+out       0.054
 lb2       0.000
 r1b      -0.020
-phi1      0.216
-phi7      0.132
-sd        0.096
-rs        0.057
-fallan (p<.05) {'lb': 195, 'lb2': 179, 'bp': 167, 'white': 179, 'bpg': 172, 'jb': 195, 'sw': 195, 'arch': 193, 'kpss': 0} ADF no rechaza 0 DW fuera de 1.5-2.5 96 |r1|>.3 63
+phi1      0.202
+phi7      0.124
+sd        0.095
+rs        0.055
+fallan (p<.05) {'lb': 195, 'lb2': 176, 'bp': 169, 'white': 180, 'bpg': 176, 'jb': 195, 'sw': 195, 'arch': 193, 'kpss': 0} ADF no rechaza 0 DW fuera de 1.5-2.5 85 |r1|>.3 62
 
 # CORRELACION ENTRE ESTACIONES
-corr media -0.0008 media |corr| 0.055 CD Pesaran -4.4
-misma línea -0.03 contiguas 0.089 otras líneas 0.002
-mismo transbordo 0.09
-[(('3', 'Copilco'), ('3', 'Universidad'), 0.67), (('2', 'Colegio Militar'), ('B', 'Villa de Aragón'), 0.52), (('5', 'Politécnico'), ('6', 'Lindavista'), 0.52), (('2', 'Colegio Militar'), ('2', 'Normal'), 0.51), (('2', 'Colegio Militar'), ('5', 'Politécnico'), 0.51), (('8', 'Bellas Artes'), ('8', 'San Juan de Letrán'), 0.49), (('1', 'Candelaria'), ('1', 'Merced'), 0.49), (('5', 'Politécnico'), ('B', 'Villa de Aragón'), 0.48)]
+corr media -0.0006 media |corr| 0.052 CD Pesaran -3.0
+misma línea -0.03 contiguas 0.086 otras líneas 0.002
+mismo transbordo 0.089
+[(('3', 'Copilco'), ('3', 'Universidad'), 0.6), (('1', 'Candelaria'), ('1', 'Merced'), 0.49), (('8', 'Bellas Artes'), ('8', 'San Juan de Letrán'), 0.48), (('12', 'Zapotitlán'), ('12', 'Nopalera'), 0.47), (('1', 'Candelaria'), ('B', 'Lagunilla'), 0.47), (('1', 'Candelaria'), ('B', 'Tepito'), 0.46), (('12', 'Tláhuac'), ('12', 'Nopalera'), 0.46), (('12', 'Tlaltenco'), ('12', 'Zapotitlán'), 0.45)]
 
 # HOMOCEDASTICIDAD
-dispersión: ordinarios 0.058 calendario 0.068 entre semana 0.053 fin de semana 0.071
-entre estaciones p5/p50/p95 [0.029, 0.057, 0.112] Levene p 0.0
-por quintil de nivel [0.063, 0.06, 0.055, 0.059, 0.057]
+dispersión: ordinarios 0.055 calendario 0.067 entre semana 0.051 fin de semana 0.069
+entre estaciones p5/p50/p95 [0.028, 0.055, 0.103] Levene p 0.0
+por quintil de nivel [0.061, 0.058, 0.053, 0.057, 0.055]
 
 # RUIDO
-planitud espectral 0.892 potencia por periodo: >90 d 2.7 15-90 d 1.75 7 d 2.22 2-3 d 0.64
-señal/ruido (var) 9.3
-ACF mediana [1.0, 0.232, 0.149, 0.121, 0.084, 0.074, 0.118, 0.155, 0.087, 0.039, 0.022, 0.012, 0.009, 0.036, 0.078, 0.023, -0.016, -0.024, -0.024, -0.039, -0.009, 0.019, -0.018, -0.057, -0.053, -0.054, -0.058, -0.034, 0.006]
+planitud espectral 0.899 potencia por periodo: >90 d 2.53 15-90 d 1.72 7 d 2.33 2-3 d 0.65
+señal/ruido (var) 9.5
+ACF mediana [1.0, 0.219, 0.144, 0.115, 0.084, 0.069, 0.108, 0.142, 0.078, 0.036, 0.022, 0.01, 0.008, 0.029, 0.068, 0.02, -0.015, -0.024, -0.024, -0.034, -0.013, 0.016, -0.021, -0.056, -0.049, -0.053, -0.055, -0.03, 0.007]
 
-# ESTABILIDAD corr efectos calendario mitades 0.91 dif media abs 9.0 vecinas 29.4 29.9 fechas 46
+# DESPUES DE LA DINAMICA
+{'dw': 1.939, 'r1': 0.028, 'r7': -0.013, 'lb': 0.0, 'bp': 0.143, 'bp0': 0.0} fallan {'lb': 184, 'bp': 73, 'bp0': 174} DW fuera 17
+dispersión entre semana 1.0 fin de semana 1.0 calendario 1.22 quintiles [1.06, 1.01, 1.0, 0.97, 0.97]
+t de Student [2.44 0.   0.87]
+ACF [ 1.     0.029  0.053  0.037 -0.005 -0.025  0.012 -0.013  0.016]
+
+# ESTABILIDAD corr efectos calendario mitades 0.916 dif media abs 9.0 vecinas 28.9 30.2 fechas 46
                                                efecto    lo     hi
-vecina (red)                                     32.3  24.6   40.4
-vecina Allende                                   59.4  51.2   68.1
-parcial                                          -8.1 -14.5   -1.2
-lluvia 10-20                                     -0.5  -1.1    0.2
-lluvia 20+                                       -0.5  -1.5    0.4
-sismo                                            -4.7 -13.4    4.9
-all_saints                                      -12.9 -14.8  -11.0
-all_saints|we                                    -2.9 -19.4   16.9
-all_souls                                       -37.9 -41.5  -34.1
-all_souls|we                                    -12.5 -35.2   18.2
-easter+0                                        -18.9 -21.0  -16.9
-easter+1                                         -8.6 -11.1   -5.9
-easter+2                                         -6.9  -8.6   -5.1
-easter+3                                         -6.0  -7.8   -4.3
-easter+4                                         -6.0  -7.8   -4.2
-easter+5                                         -6.3  -7.2   -5.3
-easter+6                                         -4.4  -7.8   -0.9
-easter+7                                         -4.1  -9.1    1.1
-easter-1                                        -38.9 -40.8  -36.9
-easter-2                                        -59.1 -60.3  -57.7
-easter-3                                        -38.8 -41.2  -36.3
-easter-4                                        -12.0 -13.7  -10.3
-easter-5                                        -11.4 -13.6   -9.1
-easter-6                                        -10.6 -12.6   -8.6
-easter-7                                         -3.6  -5.3   -1.9
-epiphany                                         -9.0 -14.6   -3.1
-epiphany|we                                     -10.3 -43.6   42.5
-grito                                           -16.9 -27.2   -5.2
-grito|we                                        -13.7 -38.0   20.0
-guadalupe                                       -13.7 -16.5  -10.9
-jan2                                            -23.5 -30.9  -15.4
-jan2|we                                          -0.2 -19.2   23.3
-mothers_day                                     -17.4 -18.6  -16.2
-mothers_day|we                                  -14.9 -27.2   -0.4
-nye                                             -40.0 -43.1  -36.7
-nye|we                                          -26.5 -38.2  -12.5
-off_01Año Nuevo                                 -74.0 -77.9  -69.4
-off_01Año Nuevo|we                              -45.0 -58.9  -26.5
-off_02Día de la Constitución                    -45.6 -49.6  -41.1
-off_03Natalicio de Benito Juárez                -47.3 -49.3  -45.3
-off_05Día del Trabajo                           -44.4 -47.5  -41.2
-off_05Día del Trabajo|we                          2.9 -56.8  145.1
-off_09Día de la Independencia                   -62.5 -66.2  -58.4
-off_09Día de la Independencia|we                -43.1 -65.2   -6.9
-off_10Transmisión del Poder Ejecutivo Federal   -47.0 -84.2   78.4
-off_11Día de la Revolución                      -45.4 -49.8  -40.6
-off_12Navidad                                   -72.5 -77.1  -66.9
-off_12Navidad|we                                -43.5 -80.8   66.9
-valentine                                         1.7  -0.5    3.9
-valentine|we                                      2.9 -28.9   49.1
-womens_day                                       -3.5  -7.3    0.5
-womens_day|we                                    -7.1  -8.7   -5.4
-world_cup                                       -32.6 -68.2   43.0
-xmas_eve                                        -36.7 -40.7  -32.5
-xmas_eve|we                                     -18.9 -31.6   -4.0
-year_end                                        -19.8 -22.2  -17.3
-year_end|we                                      -6.0 -11.9    0.4
-year_start                                       -1.6  -9.7    7.2
-year_start|we                                    -2.2 -11.6    8.1
+vecina (red)                                     33.0  26.6   39.6
+vecina Allende                                   60.1  53.1   67.5
+parcial                                          -8.1 -13.1   -2.8
+SEP                                              -2.7  -4.1   -1.3
+UNAM                                             -1.8  -2.9   -0.7
+IPN                                              -0.2  -1.4    0.9
+UNAM Copilco                                    -20.2 -23.3  -17.0
+IPN Politécnico                                 -14.1 -16.7  -11.4
+all_saints                                      -13.1 -15.1  -11.1
+all_saints|we                                    -1.9  -9.2    5.9
+all_souls                                       -38.0 -41.8  -33.9
+all_souls|we                                    -11.6 -34.8   20.0
+easter+0                                        -18.2 -20.1  -16.3
+easter+1                                         -6.5  -8.8   -4.2
+easter+2                                         -4.7  -6.5   -2.8
+easter+3                                         -3.8  -5.5   -2.1
+easter+4                                         -3.8  -5.9   -1.6
+easter+5                                         -4.1  -5.3   -2.9
+easter+6                                         -3.6  -7.2    0.0
+easter+7                                         -3.3  -8.0    1.7
+easter-1                                        -38.4 -40.2  -36.5
+easter-2                                        -57.9 -59.6  -56.0
+easter-3                                        -36.5 -39.8  -33.1
+easter-4                                         -9.6 -11.3   -7.9
+easter-5                                         -9.3 -11.4   -7.1
+easter-6                                         -8.5 -10.8   -6.1
+easter-7                                         -2.8  -4.6   -1.0
+epiphany                                         -7.5 -13.4   -1.2
+epiphany|we                                     -12.2 -43.2   35.9
+grito                                           -17.2 -27.4   -5.5
+grito|we                                        -12.6 -28.7    7.2
+guadalupe                                       -13.9 -16.7  -11.0
+jan2                                            -21.8 -28.9  -13.9
+jan2|we                                          -0.8 -20.8   24.4
+mothers_day                                     -17.3 -19.1  -15.5
+mothers_day|we                                  -14.0 -26.5    0.6
+nye                                             -38.0 -42.1  -33.6
+nye|we                                          -27.9 -39.9  -13.4
+off_01Año Nuevo                                 -73.5 -78.3  -67.6
+off_01Año Nuevo|we                              -45.9 -58.6  -29.4
+off_02Día de la Constitución                    -45.6 -48.9  -42.0
+off_03Natalicio de Benito Juárez                -47.6 -49.4  -45.7
+off_05Día del Trabajo                           -44.7 -47.6  -41.6
+off_05Día del Trabajo|we                          3.8 -60.3  171.8
+off_09Día de la Independencia                   -62.6 -66.3  -58.5
+off_09Día de la Independencia|we                -42.8 -68.0    2.3
+off_10Transmisión del Poder Ejecutivo Federal   -47.0 -84.3   78.4
+off_11Día de la Revolución                      -45.6 -49.9  -40.8
+off_12Navidad                                   -71.7 -76.6  -65.6
+off_12Navidad|we                                -44.5 -80.8   60.3
+valentine                                         1.5  -0.9    4.0
+valentine|we                                      3.9 -19.7   34.5
+womens_day                                       -4.0  -7.6   -0.1
+womens_day|we                                    -6.2  -7.5   -4.8
+world_cup                                       -32.3 -67.9   42.8
+xmas_eve                                        -35.2 -38.3  -31.9
+xmas_eve|we                                     -20.8 -34.6   -4.1
+year_end                                        -17.5 -20.3  -14.6
+year_end|we                                      -7.3 -13.3   -0.9
+year_start                                       -0.5  -8.5    8.2
+year_start|we                                    -3.4 -12.7    6.8
 
-RANGOS nivel [ 4422. 14226. 42084.] semana [  9.8  13.3  14.8  15.   16.5  -9.3 -42.3] temporada -6.9 7.0 calendario [-63.4 -13.7   2.9] red [-5.5  0.3  5.4] linea [-4.8  0.   5. ] residuo<10% 0.813 parcial 387 vecinas 511 31 tipos 53
+RANGOS nivel [ 4452. 14336. 41823.] semana [ 10.3  13.8  15.2  15.6  17.2 -10.3 -43.3] temporada -5.4 6.3 calendario [-62.8 -12.3   2.7] red [-5.   0.4  5.3] linea [-4.7 -0.   4.8] residuo<10% 0.821 parcial 387 vecinas 511 31 tipos 53

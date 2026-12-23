@@ -1,0 +1,44 @@
+institucion,inicio,fin,periodo,fuente
+SEP,2022-01-01,2022-01-02,invierno,https://www.chilango.com/noticias/puentes-vacaciones-en-el-ciclo-escolar-2021-2022/
+SEP,2022-04-11,2022-04-22,Semana Santa,https://www.chilango.com/noticias/puentes-vacaciones-en-el-ciclo-escolar-2021-2022/
+SEP,2022-07-29,2022-08-28,verano,https://www.chilango.com/noticias/puentes-vacaciones-en-el-ciclo-escolar-2021-2022/
+SEP,2022-12-19,2023-01-08,invierno,https://www.unotv.com/nacional/calendario-escolar-2022-2023-alumnos-tendran-una-semana-mas-de-descanso-en-vacaciones-de-invierno/
+SEP,2023-04-03,2023-04-14,Semana Santa,https://www.unotv.com/nacional/calendario-escolar-2022-2023-alumnos-tendran-una-semana-mas-de-descanso-en-vacaciones-de-invierno/
+SEP,2023-07-20,2023-08-27,verano,https://www.unotv.com/nacional/sep-elimina-megapuente-de-junio-2023-en-escuelas-de-nivel-basico/
+SEP,2023-12-18,2024-01-07,invierno,https://www.nmas.com.mx/nacional/vacaciones-de-semana-santa-2024-sep-cuando-son-en-mexico-calendario-escolar/
+SEP,2024-03-25,2024-04-05,Semana Santa,https://www.nmas.com.mx/nacional/vacaciones-de-semana-santa-2024-sep-cuando-son-en-mexico-calendario-escolar/
+SEP,2024-07-17,2024-08-25,verano,https://www.chilango.com/noticias/educacion/cuando-comienzan-clases-ciclo-escolar-2024-2025-sep/
+SEP,2024-12-19,2025-01-08,invierno,https://www.nmas.com.mx/nacional/sep-vacaciones-diciembre-2024-cuando-salen-descansar-en-invierno/
+SEP,2025-04-14,2025-04-25,Semana Santa,https://www.chilango.com/noticias/educacion/calendario-sep-2024-2025-fechas/
+SEP,2025-07-17,2025-08-31,verano,https://www.nmas.com.mx/nacional/sep-vacaciones-diciembre-2024-cuando-salen-descansar-en-invierno/
+SEP,2025-12-22,2026-01-11,invierno,https://politica.expansion.mx/mexico/2025/12/15/vacaciones-de-diciembre-2025-sep-regreso-a-clases
+SEP,2026-03-30,2026-04-10,Semana Santa,https://politica.expansion.mx/mexico/2025/07/15/calendario-escolar-2025-2026
+SEP,2026-07-16,2026-08-30,verano,https://politica.expansion.mx/mexico/2026/07/15/sep-publica-calendario-oficial-ciclo-escolar-2026-2027
+UNAM,2022-01-01,2022-01-30,intersemestral,https://www.enesjuriquilla.unam.mx/wp-content/uploads/2022/05/calendario-sesc_2022-2.pdf
+UNAM,2022-05-28,2022-08-07,verano,https://expansion.mx/carrera/2022/08/12/este-es-el-calendario-escolar-2022-2023-de-la-unam-y-el-ipn (fin de mayo estimado con el patron de los demas anios)
+UNAM,2022-11-26,2023-01-29,intersemestral,https://expansion.mx/carrera/2022/08/12/este-es-el-calendario-escolar-2022-2023-de-la-unam-y-el-ipn
+UNAM,2023-05-27,2023-08-06,verano,https://expansion.mx/carrera/2022/08/12/este-es-el-calendario-escolar-2022-2023-de-la-unam-y-el-ipn
+UNAM,2023-11-25,2024-01-28,intersemestral,https://expansion.mx/carrera/2023/08/07/calendario-unam-2023-2024-semestral-anual
+UNAM,2024-05-25,2024-08-04,verano,https://expansion.mx/carrera/2023/08/07/calendario-unam-2023-2024-semestral-anual
+UNAM,2024-11-23,2025-01-26,intersemestral,https://www.chilango.com/noticias/educacion/calendario-escolar-unam-2024-2025-inicio-fin-de-cursos-examenes-dias-sin-clases/ (inicio 27 ene 2025 deducido: lunes previo al asueto del 3 feb)
+UNAM,2025-05-24,2025-08-10,verano,https://www.chilango.com/noticias/educacion/calendario-escolar-unam-2024-2025-inicio-fin-de-cursos-examenes-dias-sin-clases/
+UNAM,2025-11-29,2026-02-02,intersemestral,https://www.adn40.mx/mexico/2026-01-09/calendario-unam-2026-regreso-a-clases-y-vacaciones/
+UNAM,2026-05-30,2026-08-09,verano,https://repositorio.dgae.unam.mx/pdfs/calendario_semestral2027.pdf
+IPN,2022-01-01,2022-01-30,intersemestral,https://www.ipn.mx/assets/files/ccs/docs/comunicados/2021/07/c-117-2021.pdf (clases a distancia hasta el 30 ene 2022)
+IPN,2022-04-14,2022-04-22,Semana Santa,https://www.chilango.com/noticias/fechas-clave-del-calendario-escolar-sep-unam-ipn/
+IPN,2022-06-24,2022-08-14,verano,https://www.ipn.mx/assets/files/ccs/docs/comunicados/2021/07/c-117-2021.pdf
+IPN,2022-12-23,2023-01-03,invierno,https://mexico.quadratin.com.mx/calendario-2022-2023-de-ipn-contempla-180-dias-habiles/
+IPN,2023-01-07,2023-01-29,intersemestral,https://mexico.quadratin.com.mx/calendario-2022-2023-de-ipn-contempla-180-dias-habiles/
+IPN,2023-04-06,2023-04-14,Semana Santa,https://mexico.quadratin.com.mx/calendario-2022-2023-de-ipn-contempla-180-dias-habiles/
+IPN,2023-06-27,2023-08-27,verano,https://mexico.quadratin.com.mx/calendario-2022-2023-de-ipn-contempla-180-dias-habiles/
+IPN,2023-12-23,2024-01-03,invierno,estimado con el patron de los demas anios
+IPN,2024-01-23,2024-02-12,intersemestral,https://www.chilango.com/noticias/ipn-calendario-2023-2024-inicio-de-clases-vacaciones-puentes/
+IPN,2024-07-09,2024-08-25,verano,https://www.chilango.com/noticias/ipn-calendario-2023-2024-inicio-de-clases-vacaciones-puentes/
+IPN,2024-12-23,2025-01-05,invierno,https://www.chilango.com/noticias/educacion/ipn-calendario-2024-2025-inicio-de-clases-vacaciones-feriados/
+IPN,2025-01-22,2025-02-10,intersemestral,https://www.chilango.com/noticias/educacion/ipn-calendario-2024-2025-inicio-de-clases-vacaciones-feriados/
+IPN,2025-04-17,2025-04-25,Semana Santa,https://www.chilango.com/noticias/educacion/ipn-calendario-2024-2025-inicio-de-clases-vacaciones-feriados/
+IPN,2025-07-08,2025-08-24,verano,https://www.chilango.com/noticias/educacion/ipn-calendario-2024-2025-inicio-de-clases-vacaciones-feriados/
+IPN,2025-12-22,2026-01-02,invierno,https://www.merca20.com/?p=12510661
+IPN,2026-01-17,2026-02-02,intersemestral,https://www.merca20.com/?p=12510661
+IPN,2026-03-30,2026-04-10,Semana Santa,https://www.merca20.com/?p=12510661
+IPN,2026-07-02,2026-08-23,verano,https://www.chilango.com/noticias/educacion/ipn-calendario-escolar-2025-2026/

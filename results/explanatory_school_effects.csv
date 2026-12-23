@@ -1,0 +1,196 @@
+line,station,SEP,UNAM,IPN
+1,Pantitlán,0.1,-0.6,0.6
+1,Zaragoza,0.9,-1.0,1.6
+1,Gómez Farías,0.5,-0.9,1.6
+1,Boulevard Puerto Aéreo,1.3,-1.6,1.0
+1,Balbuena,-1.2,-2.0,0.5
+1,Moctezuma,-2.0,-1.0,0.5
+1,San Lázaro,3.4,-1.6,0.1
+1,Candelaria,2.7,-0.1,1.0
+1,Merced,1.0,-0.8,2.3
+1,Pino Suárez,2.5,0.3,-2.0
+1,Isabel la Católica,-2.4,-2.7,0.5
+1,Salto del Agua,-0.3,-3.2,1.5
+1,Balderas,-4.4,-3.0,-0.8
+1,Cuauhtémoc,-4.7,-2.3,0.1
+1,Insurgentes,-2.0,1.5,1.7
+1,Sevilla,-0.6,2.1,1.2
+1,Chapultepec,1.9,-0.3,3.6
+1,Juanacatlán,-0.2,-1.7,0.4
+1,Tacubaya,-2.2,-1.1,3.9
+1,Observatorio,2.3,-1.9,4.2
+2,Cuatro Caminos,-3.1,-4.6,-1.2
+2,Panteones,-3.4,-2.0,-1.8
+2,Tacuba,-2.4,-1.4,-0.6
+2,Cuitláhuac,-4.2,-1.4,2.5
+2,Popotla,-10.5,-1.8,-10.2
+2,Colegio Militar,-11.3,-4.3,-13.7
+2,Normal,-7.7,-1.1,-12.4
+2,San Cosme,-7.9,-1.2,-1.9
+2,Revolución,-1.7,-0.2,0.7
+2,Hidalgo,-1.3,-0.7,1.6
+2,Bellas Artes,4.5,1.2,2.0
+2,Allende,3.2,1.4,0.8
+2,Zócalo/Tenochtitlan,6.5,-1.5,4.8
+2,Pino Suárez,-1.2,-1.3,0.7
+2,San Antonio Abad,-4.6,-2.7,0.1
+2,Chabacano,-1.3,0.2,-0.4
+2,Viaducto,-2.7,-1.2,0.6
+2,Xola,-2.9,-1.4,-1.0
+2,Villa de Cortés,-3.0,-1.4,-1.7
+2,Nativitas,-2.8,-0.3,0.3
+2,Portales,-2.1,-1.2,0.5
+2,Ermita,-3.5,-1.5,0.8
+2,General Anaya,-3.3,-2.0,-1.3
+2,Tasqueña,-1.2,-2.8,-0.1
+3,Indios Verdes,-0.9,-3.0,-0.5
+3,Deportivo 18 de Marzo,-3.9,-4.5,-0.7
+3,Potrero,-2.1,-2.1,-2.8
+3,La Raza,-2.1,-2.5,-1.7
+3,Tlatelolco,-3.7,-2.3,1.3
+3,Guerrero,-2.5,-1.9,0.1
+3,Hidalgo,-2.7,-0.6,-0.7
+3,Juárez,-3.6,-2.1,0.6
+3,Balderas,-5.7,-1.6,3.6
+3,Niños Héroes,-7.0,-4.3,0.6
+3,Hospital General,-1.6,-1.4,1.4
+3,Centro Médico,-1.3,-0.3,0.8
+3,Etiopía/Plaza de la Transparencia,-3.4,-3.5,0.0
+3,Eugenia,-1.9,-1.9,-0.2
+3,División del Norte,-4.7,-2.0,-2.1
+3,Zapata,-1.6,-3.1,-0.4
+3,Coyoacán,-2.3,-0.3,1.2
+3,Viveros/Derechos Humanos,-1.7,-2.3,0.6
+3,Miguel Ángel de Quevedo,-0.6,-0.2,0.6
+3,Copilco,-3.9,-20.2,-4.4
+3,Universidad,-0.7,-13.3,-3.1
+4,Santa Anita,-3.7,-1.6,1.0
+4,Jamaica,-5.2,-0.3,-1.1
+4,Fray Servando,-5.7,-1.9,2.0
+4,Candelaria,-3.2,-2.4,2.5
+4,Morelos,-0.2,-1.5,0.1
+4,Canal del Norte,-3.7,-1.4,-8.9
+4,Consulado,-1.4,-1.6,-0.0
+4,Bondojito,-1.7,-1.0,-0.8
+4,Talismán,-4.8,-1.2,-0.6
+4,Martín Carrera,-4.1,-0.6,-0.1
+5,Politécnico,-10.0,-3.6,-14.1
+5,Instituto del Petróleo,-5.1,-1.6,-1.3
+5,Autobuses del Norte,0.5,-12.7,-0.1
+5,La Raza,-5.0,-4.2,-4.5
+5,Misterios,-5.2,-2.2,-1.8
+5,Valle Gómez,-4.2,-2.7,-1.8
+5,Consulado,-5.0,-0.4,-0.0
+5,Eduardo Molina,-5.4,-3.5,-3.5
+5,Aragón,-4.7,-2.5,-2.7
+5,Oceanía,-3.8,-2.7,-3.1
+5,Terminal Aérea,-0.2,-0.3,1.0
+5,Hangares,-2.9,-1.9,-0.3
+5,Pantitlán,-3.4,-2.3,-3.4
+6,El Rosario,-6.8,-8.0,-5.7
+6,Tezozómoc,-3.9,-2.3,-3.2
+6,UAM-Azcapotzalco,-3.6,-2.1,-1.6
+6,Ferrería/Arena Ciudad de México,-11.1,-4.8,-12.1
+6,Norte 45,-1.6,-1.4,1.0
+6,Vallejo,-1.2,-1.3,-0.1
+6,Instituto del Petróleo,-7.2,-0.5,-2.5
+6,Lindavista,-6.4,-3.1,-13.6
+6,Deportivo 18 de Marzo,-4.8,-2.8,-1.4
+6,La Villa/Basílica,4.6,-3.3,0.7
+6,Martín Carrera,-3.6,-2.9,-3.0
+7,El Rosario,-3.6,-3.5,-0.4
+7,Aquiles Serdán,-1.9,-1.7,0.3
+7,Camarones,-1.9,-1.0,-1.6
+7,Refinería,-2.0,2.4,0.6
+7,Tacuba,-3.0,-1.3,-1.2
+7,San Joaquín,-0.5,-2.1,0.1
+7,Polanco,-2.1,0.8,1.0
+7,Auditorio,-1.7,1.7,0.3
+7,Constituyentes,-4.1,1.6,1.0
+7,Tacubaya,-3.1,-1.3,0.3
+7,San Pedro de los Pinos,-3.7,-2.5,-0.9
+7,San Antonio,-2.8,-0.7,0.6
+7,Mixcoac,-1.6,-2.3,-1.1
+7,Barranca del Muerto,-3.3,-3.9,-1.1
+8,Garibaldi/Lagunilla,-0.6,-2.6,0.2
+8,Bellas Artes,3.3,0.8,0.2
+8,San Juan de Letrán,2.6,0.9,0.5
+8,Salto del Agua,-1.0,-0.9,1.8
+8,Doctores,-3.4,-1.0,0.3
+8,Obrera,-2.0,-1.1,-0.3
+8,Chabacano,-4.0,-0.2,-1.0
+8,La Viga,-1.9,-2.3,0.3
+8,Santa Anita,-3.4,-2.5,0.0
+8,Coyuya,-3.4,-1.1,-2.6
+8,Iztacalco,-9.7,-2.7,-8.0
+8,Apatlaco,-0.8,-1.0,-0.2
+8,Aculco,-2.5,-1.7,0.2
+8,Escuadrón 201,-3.4,-2.4,-0.6
+8,Atlalilco,-2.0,-1.9,0.6
+8,Iztapalapa,-1.3,-2.0,1.0
+8,Cerro de la Estrella,-3.4,-2.6,0.1
+8,UAM-I,-3.5,-1.5,-0.7
+8,Constitución de 1917,-3.1,-1.3,0.4
+9,Pantitlán,-0.6,-0.6,1.5
+9,Puebla,-1.8,-3.1,2.9
+9,Ciudad Deportiva,-7.5,-3.6,5.0
+9,Velódromo,-0.3,-0.3,0.4
+9,Mixiuhca,-3.2,-1.4,1.1
+9,Jamaica,-2.9,0.1,3.7
+9,Chabacano,-0.3,-0.2,-2.5
+9,Lázaro Cárdenas,-0.8,-0.7,-0.2
+9,Centro Médico,-3.1,0.6,0.2
+9,Chilpancingo,-2.8,-0.7,1.4
+9,Patriotismo,-5.9,-1.6,1.2
+9,Tacubaya,-2.9,-2.1,-0.1
+A,Pantitlán,-4.4,-1.3,-0.4
+A,Agrícola Oriental,-1.0,-1.8,0.1
+A,Canal de San Juan,-0.8,-4.0,0.2
+A,Tepalcates,-4.0,-7.0,-4.2
+A,Guelatao,-2.6,-11.1,-4.2
+A,Peñón Viejo,-2.8,-1.9,-1.3
+A,Acatitla,-0.9,-2.2,-1.3
+A,Santa Marta,-1.9,-3.3,-1.6
+A,Los Reyes,-0.8,-1.6,-1.3
+A,La Paz,-0.6,-2.8,0.3
+B,Buenavista,-0.6,-2.3,-0.1
+B,Guerrero,-2.6,-0.9,1.0
+B,Garibaldi/Lagunilla,3.5,-0.0,-0.3
+B,Lagunilla,4.0,0.4,-0.2
+B,Tepito,4.8,-0.3,-0.3
+B,Morelos,0.5,-1.2,-0.9
+B,San Lázaro,1.2,-3.2,-1.1
+B,Ricardo Flores Magón,-1.3,-1.5,0.4
+B,Romero Rubio,-1.4,-0.4,0.2
+B,Oceanía,-2.3,-1.9,-2.1
+B,Deportivo Oceanía,-8.3,-1.9,-11.6
+B,Bosque de Aragón,-0.8,-1.1,-0.7
+B,Villa de Aragón,-12.5,-7.7,-13.3
+B,Nezahualcóyotl,-2.8,-11.2,-1.9
+B,Impulsora,-3.9,-7.9,-1.3
+B,Río de los Remedios,-1.8,-2.2,-1.7
+B,Múzquiz,-3.3,-0.8,-0.3
+B,Ecatepec,-6.6,-3.6,-2.8
+B,Olímpica,-2.8,-2.4,-0.5
+B,Plaza Aragón,-1.4,-2.0,1.5
+B,Ciudad Azteca,-2.9,-2.9,-0.9
+12,Tláhuac,-2.7,-1.9,-1.5
+12,Tlaltenco,-2.0,-1.8,-1.2
+12,Zapotitlán,-3.5,-2.1,-1.5
+12,Nopalera,-3.1,-2.0,-1.2
+12,Olivos,-2.4,-4.6,-0.7
+12,Tezonco,-3.2,-2.5,-0.6
+12,Periférico Oriente,-1.5,-1.7,-1.0
+12,Calle 11,-4.6,-2.2,0.1
+12,Lomas Estrella,-3.0,-1.3,0.1
+12,San Andrés Tomatlán,-9.9,-3.6,-6.6
+12,Culhuacán,-4.0,-3.0,-1.6
+12,Atlalilco,-3.2,-3.1,1.1
+12,Mexicaltzingo,-5.9,-2.3,2.5
+12,Ermita,-4.8,-2.1,-0.7
+12,Eje Central,-4.3,-2.4,0.5
+12,Parque de los Venados,-4.8,-1.9,-0.3
+12,Zapata,-1.5,-2.0,-0.4
+12,Hospital 20 de Noviembre,-4.1,-2.9,0.4
+12,Insurgentes Sur,-1.8,-0.7,1.0
+12,Mixcoac,-5.3,-2.4,0.1
