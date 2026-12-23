@@ -1,0 +1,372 @@
+ID_Auditoria,Fecha,Linea,Estacion,Direccion_Anomalia,Hallazgo_Principal,has_source
+ANOM-4,2022-01-02,linea 8,constitución de 1917,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-38,2022-05-01,linea 7,polanco,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-70,2022-11-27,linea 2,bellas artes,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-13,2022-02-07,linea 2,cuatro caminos,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-342,2025-12-21,linea 3,universidad,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-140,2023-10-23,linea 1,insurgentes,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-210,2024-06-29,linea 8,bellas artes,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-174,2024-03-01,linea 8,san juan de letrán,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-35,2022-04-25,linea 5,pantitlán,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-225,2024-09-13,linea 9,pantitlán,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-66,2022-10-30,linea 2,bellas artes,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-304,2025-07-21,linea 2,allende,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-155,2023-12-19,linea 1,pantitlán,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-6,2022-01-03,linea 5,autobuses del norte,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-85,2023-01-10,linea 2,allende,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-41,2022-05-06,linea 1,pantitlán,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-43,2022-06-04,linea b,buenavista,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-113,2023-04-28,linea 2,bellas artes,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-16,2022-03-04,linea 2,bellas artes,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-77,2022-12-25,linea 9,mixiuhca,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-10,2022-01-23,linea 3,copilco,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-301,2025-06-28,linea 8,san juan de letrán,Alza (Pico atípico),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-323,2025-10-26,linea 9,ciudad deportiva,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-212,2024-07-14,linea 3,copilco,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-49,2022-07-17,linea 7,polanco,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-61,2022-09-25,linea 7,barranca del muerto,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-354,2026-01-10,linea 9,ciudad deportiva,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-320,2025-10-18,linea 9,tacubaya,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-74,2022-12-22,linea 2,tacuba,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-40,2022-05-01,linea a,los reyes,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-119,2023-06-03,linea 8,san juan de letrán,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-317,2025-10-16,linea 6,martín carrera,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-104,2023-03-30,linea 9,ciudad deportiva,Alza (Pico atípico),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-73,2022-12-18,linea 7,polanco,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-166,2024-01-14,linea a,santa marta,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-56,2022-09-08,linea 1,balderas,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-125,2023-07-30,linea 5,politécnico,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-229,2024-10-19,linea a,pantitlán,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-194,2024-04-10,linea 5,politécnico,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-319,2025-10-18,linea 4,jamaica,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-318,2025-10-18,linea 1,candelaria,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-310,2025-09-13,linea 9,ciudad deportiva,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-213,2024-07-17,linea 1,boulevard puerto aéreo,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-2,2022-01-02,linea 2,colegio militar,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-296,2025-05-20,linea 2,hidalgo,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-322,2025-10-26,linea 3,hidalgo,Alza (Pico atípico),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-44,2022-06-17,linea 3,zapata,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-305,2025-07-28,linea 1,san lázaro,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-307,2025-08-18,linea 1,san lázaro,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-25,2022-04-09,linea 7,polanco,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-330,2025-11-13,linea a,los reyes,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-105,2023-03-31,linea 8,garibaldi/lagunilla,Alza (Pico atípico),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-228,2024-09-30,linea 1,san lázaro,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-341,2025-12-21,linea 3,zapata,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-133,2023-09-16,linea 3,deportivo 18 de marzo,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-51,2022-08-07,linea 2,colegio militar,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-26,2022-04-10,linea 3,coyoacán,Alza (Pico atípico),Evento Cívico / Jornada Electoral ,True
+ANOM-39,2022-05-01,linea 8,atlalilco,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-36,2022-05-01,linea 3,tlatelolco,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-5,2022-01-02,linea a,tepalcates,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-23,2022-04-05,linea 2,revolución,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-93,2023-02-14,linea b,múzquiz,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-48,2022-07-10,linea 6,lindavista,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-42,2022-06-01,linea 2,ermita,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-47,2022-07-10,linea 1,candelaria,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-355,2026-01-11,linea 7,mixcoac,Alza (Pico atípico),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-208,2024-05-26,linea 8,iztapalapa,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-331,2025-11-14,linea 1,gómez farías,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-178,2024-03-23,linea 6,lindavista,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-152,2023-12-16,linea 9,ciudad deportiva,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-256,2024-12-22,linea b,villa de aragón,Alza (Pico atípico),Contingencia Ambiental,False
+ANOM-221,2024-08-26,linea 2,colegio militar,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-54,2022-08-23,linea b,san lázaro,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-326,2025-11-03,linea 2,portales,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-110,2023-04-16,linea 2,general anaya,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-53,2022-08-11,linea b,lagunilla,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-171,2024-01-28,linea 3,zapata,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-19,2022-04-02,linea 2,colegio militar,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-255,2024-12-22,linea 3,viveros/derechos humanos,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-76,2022-12-25,linea 5,instituto del petróleo,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-209,2024-05-31,linea 12,calle 11,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-50,2022-07-31,linea b,villa de aragón,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-199,2024-05-01,linea a,acatitla,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",False
+ANOM-82,2023-01-01,linea 8,cerro de la estrella,Alza (Pico atípico),Contingencia Ambiental,True
+ANOM-167,2024-01-19,linea 8,doctores,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-344,2025-12-21,linea 8,escuadrón 201,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-333,2025-11-17,linea 2,portales,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),False
+ANOM-21,2022-04-03,linea 2,xola,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-123,2023-07-17,linea 12,culhuacán,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-251,2024-12-11,linea 5,misterios,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-164,2024-01-10,linea 3,eugenia,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-165,2024-01-11,linea 3,centro médico,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-150,2023-12-08,linea 1,boulevard puerto aéreo,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-27,2022-04-10,linea 3,hospital general,Alza (Pico atípico),Evento Cívico / Jornada Electoral ,True
+ANOM-193,2024-04-09,linea b,deportivo oceanía,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),True
+ANOM-87,2023-01-16,linea b,morelos,Alza (Pico atípico),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-3,2022-01-02,linea 7,san antonio,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-329,2025-11-07,linea 12,lomas estrella,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-327,2025-11-04,linea 9,centro médico,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-328,2025-11-06,linea 8,obrera,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-217,2024-08-04,linea b,deportivo oceanía,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-37,2022-05-01,linea 4,canal del norte,Alza (Pico atípico),Feriado No Oficial / Cultural,True
+ANOM-78,2022-12-25,linea b,guerrero,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-34,2022-04-24,linea 7,aquiles serdán,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-72,2022-12-14,linea a,acatitla,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-346,2025-12-21,linea b,plaza aragón,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-112,2023-04-21,linea a,acatitla,Alza (Pico atípico),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-89,2023-01-18,linea 12,zapata,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-18,2022-03-27,linea 7,aquiles serdán,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-67,2022-10-30,linea 8,apatlaco,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-7,2022-01-03,linea 7,camarones,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-153,2023-12-17,linea 5,la raza,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-88,2023-01-18,linea 12,ermita,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-345,2025-12-21,linea b,oceanía,Alza (Pico atípico),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-252,2024-12-11,linea 6,deportivo 18 de marzo,Alza (Pico atípico),Feriado No Oficial / Cultural,False
+ANOM-138,2023-10-11,linea b,garibaldi/lagunilla,Alza (Pico atípico),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-343,2025-12-21,linea 6,uam-azcapotzalco,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-22,2022-04-03,linea 8,la viga,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-338,2025-11-27,linea 12,tlaltenco,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-127,2023-08-10,linea b,morelos,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-298,2025-06-07,linea 4,morelos,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-122,2023-07-01,linea 8,chabacano,Alza (Pico atípico),Clima Extremo (Inundaciones severas),True
+ANOM-111,2023-04-16,linea 6,uam-azcapotzalco,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-71,2022-12-11,linea 4,bondojito,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-28,2022-04-10,linea 4,santa anita,Alza (Pico atípico),Evento Cívico / Jornada Electoral ,True
+ANOM-334,2025-11-17,linea 4,jamaica,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-90,2023-01-20,linea b,ricardo flores magón,Alza (Pico atípico),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-131,2023-09-11,linea 6,deportivo 18 de marzo,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),True
+ANOM-177,2024-03-22,linea 4,santa anita,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-151,2023-12-11,linea 6,deportivo 18 de marzo,Alza (Pico atípico),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-218,2024-08-11,linea 4,talismán,Alza (Pico atípico),Falsa Alarma (Se investigó y fue ruido normal),True
+ANOM-148,2023-11-12,linea 4,santa anita,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-202,2024-05-10,linea 6,deportivo 18 de marzo,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-198,2024-05-01,linea 6,instituto del petróleo,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-295,2025-05-17,linea 5,valle gómez,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-115,2023-05-01,linea 6,instituto del petróleo,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-303,2025-07-13,linea 12,tlaltenco,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-139,2023-10-15,linea 5,valle gómez,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-91,2023-01-29,linea 4,morelos,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-84,2023-01-08,linea b,morelos,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-315,2025-09-16,linea 5,aragón,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-302,2025-06-30,linea 8,santa anita,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-249,2024-12-01,linea 3,guerrero,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-236,2024-11-02,linea 8,chabacano,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-126,2023-07-31,linea 5,misterios,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-136,2023-10-01,linea 5,consulado,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-350,2025-12-25,linea 6,uam-azcapotzalco,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-289,2025-05-01,linea b,guerrero,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-366,2026-03-08,linea 12,tlaltenco,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-332,2025-11-16,linea b,guerrero,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-29,2022-04-14,linea 4,consulado,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-207,2024-05-11,linea 7,tacubaya,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-312,2025-09-15,linea 4,bondojito,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-216,2024-08-04,linea 12,lomas estrella,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-353,2026-01-10,linea 6,tezozómoc,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-161,2024-01-01,linea 5,instituto del petróleo,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-253,2024-12-12,linea 8,cerro de la estrella,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",False
+ANOM-179,2024-03-23,linea 6,norte 45,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-372,2026-03-31,linea 2,panteones,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-214,2024-07-20,linea a,agrícola oriental,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),True
+ANOM-159,2023-12-26,linea 4,canal del norte,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-55,2022-09-04,linea b,oceanía,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-311,2025-09-15,linea 4,canal del norte,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-172,2024-02-11,linea 12,zapata,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-46,2022-07-03,linea 9,jamaica,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-32,2022-04-16,linea 2,popotla,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-220,2024-08-25,linea 12,lomas estrella,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-92,2023-02-12,linea a,canal de san juan,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-162,2024-01-01,linea 5,oceanía,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-116,2023-05-01,linea 8,doctores,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-316,2025-09-28,linea 12,ermita,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-369,2026-03-22,linea 9,centro médico,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-117,2023-05-01,linea a,acatitla,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-340,2025-12-12,linea 4,canal del norte,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-357,2026-01-18,linea 1,balbuena,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-132,2023-09-14,linea 9,jamaica,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-300,2025-06-22,linea 3,viveros/derechos humanos,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-222,2024-08-26,linea 5,eduardo molina,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-250,2024-12-01,linea 3,eugenia,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-14,2022-02-20,linea a,peñón viejo,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-308,2025-08-31,linea 12,eje central,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-121,2023-06-19,linea 9,chabacano,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-280,2025-04-18,linea 5,valle gómez,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-143,2023-11-02,linea 4,bondojito,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-83,2023-01-03,linea 3,eugenia,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-285,2025-05-01,linea 2,ermita,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-196,2024-05-01,linea 2,viaducto,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-297,2025-05-25,linea 2,viaducto,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-200,2024-05-10,linea 12,san andrés tomatlán,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-364,2026-02-22,linea 12,ermita,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-269,2025-02-19,linea b,morelos,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-248,2024-12-01,linea 12,zapotitlán,Baja (Caída atípica),Contingencia Ambiental,True
+ANOM-260,2024-12-24,linea 7,tacubaya,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",False
+ANOM-276,2025-03-16,linea 12,san andrés tomatlán,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-286,2025-05-01,linea 7,camarones,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-359,2026-02-01,linea 12,zapata,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-118,2023-05-21,linea 8,garibaldi/lagunilla,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-306,2025-08-10,linea 12,calle 11,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-96,2023-02-25,linea 8,aculco,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-267,2025-02-15,linea 12,hospital 20 de noviembre,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-101,2023-03-15,linea b,garibaldi/lagunilla,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-279,2025-04-17,linea 4,canal del norte,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-238,2024-11-03,linea 3,tlatelolco,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-69,2022-11-05,linea 8,iztapalapa,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-58,2022-09-10,linea 8,atlalilco,Baja (Caída atípica),Clima Extremo (Inundaciones severas),False
+ANOM-275,2025-03-16,linea 12,zapotitlán,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-277,2025-03-16,linea 12,eje central,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-215,2024-07-21,linea 12,olivos,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-239,2024-11-03,linea 9,patriotismo,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-203,2024-05-10,linea 7,san pedro de los pinos,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-230,2024-10-27,linea 12,calle 11,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-262,2025-01-01,linea 8,apatlaco,Baja (Caída atípica),Contingencia Ambiental,True
+ANOM-160,2024-01-01,linea 12,parque de los venados,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-100,2023-03-12,linea b,villa de aragón,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-57,2022-09-10,linea 7,mixcoac,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-64,2022-10-15,linea 4,martín carrera,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-191,2024-03-29,linea b,garibaldi/lagunilla,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-33,2022-04-16,linea 7,camarones,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-243,2024-11-17,linea 1,gómez farías,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-226,2024-09-16,linea 12,calle 11,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-197,2024-05-01,linea 6,lindavista,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-235,2024-11-02,linea 2,cuitláhuac,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-109,2023-04-09,linea 8,uam-i,Baja (Caída atípica),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-224,2024-09-01,linea 12,mixcoac,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-237,2024-11-03,linea 12,calle 11,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-281,2025-04-18,linea b,guerrero,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-291,2025-05-10,linea 12,tezonco,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-135,2023-09-17,linea 8,garibaldi/lagunilla,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-65,2022-10-15,linea 6,lindavista,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-170,2024-01-26,linea 7,tacuba,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-365,2026-02-22,linea b,impulsora,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-195,2024-04-14,linea 2,cuitláhuac,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-31,2022-04-15,linea 8,aculco,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-361,2026-02-15,linea 12,calle 11,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-24,2022-04-09,linea 2,portales,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-284,2025-04-27,linea 1,salto del agua,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-189,2024-03-29,linea b,ricardo flores magón,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-325,2025-11-01,linea 12,olivos,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-79,2022-12-26,linea a,canal de san juan,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-206,2024-05-11,linea 3,coyoacán,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-351,2026-01-01,linea 3,tlatelolco,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-20,2022-04-03,linea 1,salto del agua,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-324,2025-11-01,linea 12,mexicaltzingo,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-59,2022-09-16,linea 8,salto del agua,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-102,2023-03-19,linea a,los reyes,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-371,2026-03-29,linea 2,xola,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-268,2025-02-16,linea 12,mixcoac,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-288,2025-05-01,linea b,nezahualcóyotl,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-75,2022-12-24,linea 2,portales,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-185,2024-03-29,linea 3,guerrero,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-233,2024-11-02,linea 12,nopalera,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-254,2024-12-12,linea b,ecatepec,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-98,2023-03-05,linea 6,martín carrera,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-163,2024-01-01,linea 8,coyuya,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-287,2025-05-01,linea 8,coyuya,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-244,2024-11-17,linea 5,autobuses del norte,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-134,2023-09-17,linea 3,etiopía/plaza de la transparencia,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-274,2025-03-09,linea 12,olivos,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-283,2025-04-19,linea 8,salto del agua,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-356,2026-01-14,linea 2,viaducto,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-62,2022-10-07,linea 5,autobuses del norte,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-183,2024-03-29,linea 12,zapotitlán,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-52,2022-08-07,linea 3,zapata,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-227,2024-09-29,linea 12,olivos,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-232,2024-11-01,linea 9,patriotismo,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-367,2026-03-14,linea 7,san joaquín,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-130,2023-09-09,linea 8,escuadrón 201,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-128,2023-09-01,linea 8,escuadrón 201,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-12,2022-01-31,linea a,guelatao,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),True
+ANOM-17,2022-03-06,linea 1,salto del agua,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-186,2024-03-29,linea 5,terminal aérea,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-362,2026-02-15,linea 12,mixcoac,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-321,2025-10-19,linea 12,tezonco,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-95,2023-02-19,linea 1,tacubaya,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-149,2023-11-19,linea b,nezahualcóyotl,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-175,2024-03-02,linea 2,revolución,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-147,2023-11-11,linea 1,sevilla,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-358,2026-01-25,linea 7,constituyentes,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-352,2026-01-01,linea b,múzquiz,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-201,2024-05-10,linea 6,el rosario,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-360,2026-02-01,linea 12,tezonco,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-45,2022-06-25,linea 3,zapata,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-15,2022-02-27,linea 1,gómez farías,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-242,2024-11-17,linea 1,san lázaro,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-335,2025-11-23,linea 7,san joaquín,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-265,2025-02-02,linea 12,nopalera,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-240,2024-11-13,linea b,río de los remedios,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-292,2025-05-10,linea 7,san joaquín,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-11,2022-01-30,linea 1,salto del agua,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-114,2023-05-01,linea 3,la raza,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-145,2023-11-06,linea b,múzquiz,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-231,2024-11-01,linea 2,colegio militar,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-9,2022-01-21,linea 2,san cosme,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-8,2022-01-16,linea 1,sevilla,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-299,2025-06-22,linea 1,isabel la católica,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-60,2022-09-17,linea 1,tacubaya,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-176,2024-03-08,linea 8,san juan de letrán,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-182,2024-03-28,linea 7,aquiles serdán,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-263,2025-01-15,linea b,ciudad azteca,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-272,2025-03-08,linea 1,salto del agua,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-129,2023-09-01,linea a,la paz,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-247,2024-11-30,linea 2,nativitas,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-270,2025-02-23,linea 12,tezonco,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-348,2025-12-25,linea 1,san lázaro,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-363,2026-02-22,linea 1,isabel la católica,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-309,2025-09-06,linea 7,barranca del muerto,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-314,2025-09-16,linea 12,nopalera,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-106,2023-04-03,linea b,ecatepec,Baja (Caída atípica),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True
+ANOM-211,2024-07-08,linea a,los reyes,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-158,2023-12-24,linea 2,bellas artes,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-290,2025-05-10,linea 1,zaragoza,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-347,2025-12-24,linea 1,isabel la católica,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-278,2025-04-13,linea 1,pantitlán,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-180,2024-03-28,linea 2,chabacano,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-349,2025-12-25,linea 5,pantitlán,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-205,2024-05-10,linea a,tepalcates,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-266,2025-02-03,linea 12,insurgentes sur,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-273,2025-03-09,linea 12,insurgentes sur,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-259,2024-12-24,linea 7,san joaquín,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-141,2023-10-30,linea b,ecatepec,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-223,2024-08-31,linea 7,barranca del muerto,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-313,2025-09-15,linea b,nezahualcóyotl,Baja (Caída atípica),Clima Extremo (Inundaciones severas),True
+ANOM-94,2023-02-19,linea 1,balderas,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-63,2022-10-09,linea a,pantitlán,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-81,2022-12-31,linea 9,chilpancingo,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-370,2026-03-29,linea 12,insurgentes sur,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-219,2024-08-18,linea 9,velódromo,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-282,2025-04-19,linea 2,chabacano,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-169,2024-01-24,linea 3,miguel ángel de quevedo,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-261,2024-12-25,linea 5,pantitlán,Baja (Caída atípica),Contingencia Ambiental,True
+ANOM-99,2023-03-12,linea 1,balderas,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-97,2023-03-05,linea 1,balderas,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-188,2024-03-29,linea b,deportivo oceanía,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-264,2025-01-26,linea 12,insurgentes sur,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-258,2024-12-24,linea 3,deportivo 18 de marzo,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-144,2023-11-02,linea 7,san joaquín,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-257,2024-12-24,linea 3,copilco,Baja (Caída atípica),Falsa Alarma (Se investigó y fue ruido normal),False
+ANOM-108,2023-04-07,linea 3,eugenia,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-271,2025-02-23,linea 2,cuatro caminos,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-80,2022-12-31,linea 2,chabacano,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),True
+ANOM-103,2023-03-20,linea 1,balderas,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-181,2024-03-28,linea 2,revolución,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-192,2024-03-30,linea 2,chabacano,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-120,2023-06-11,linea 1,insurgentes,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-107,2023-04-06,linea 1,observatorio,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-173,2024-02-27,linea 3,coyoacán,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-339,2025-12-07,linea 9,pantitlán,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-187,2024-03-29,linea a,santa marta,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-337,2025-11-25,linea 2,hidalgo,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-157,2023-12-24,linea 12,periférico oriente,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-293,2025-05-15,linea 3,copilco,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-137,2023-10-04,linea 2,pino suárez,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-234,2024-11-02,linea 12,tláhuac,Baja (Caída atípica),Falla Oculta (No hay reporte oficial del incidente),False
+ANOM-368,2026-03-17,linea 2,san antonio abad,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-154,2023-12-18,linea 3,coyoacán,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-146,2023-11-10,linea 1,observatorio,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-124,2023-07-29,linea 9,puebla,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-168,2024-01-22,linea 7,barranca del muerto,Baja (Caída atípica),"Falla Técnica / Eléctrica (Cortocircuito, energía)",True
+ANOM-294,2025-05-17,linea 12,tláhuac,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-246,2024-11-24,linea 12,tláhuac,Baja (Caída atípica),"Incidente Externo (Persona en vías, riña, salud)",True
+ANOM-184,2024-03-29,linea 2,hidalgo,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-204,2024-05-10,linea 8,constitución de 1917,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-30,2022-04-15,linea 3,copilco,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-142,2023-11-01,linea 3,copilco,Baja (Caída atípica),"Falla Mecánica (Tren averiado, puertas, desalojo)",True
+ANOM-86,2023-01-14,linea 2,bellas artes,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-241,2024-11-15,linea 2,zócalo/tenochtitlan,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-156,2023-12-19,linea 9,pantitlán,Baja (Caída atípica),"Cierre Programado (Mantenimiento, remodelación)",True
+ANOM-68,2022-11-02,linea 3,copilco,Baja (Caída atípica),Feriado No Oficial / Cultural,True
+ANOM-245,2024-11-18,linea 2,zócalo/tenochtitlan,Baja (Caída atípica),Feriado No Oficial / Cultural,False
+ANOM-336,2025-11-25,linea 2,pino suárez,Baja (Caída atípica),"Evento Masivo (Concierto, partido, manifestación)",True
+ANOM-190,2024-03-29,linea b,buenavista,Baja (Caída atípica),Efecto Sustitución (Falla en Metrobús u otra línea o estación),True

@@ -1,0 +1,95 @@
+Triduum share crit A 0.22930937675463223 n 2042 rate 0.748533724340176 B 46 0.01686217008797654
+                        days       n     A      rA     B      rB           pax   paxsh
+cultural                  50    9047  1348  0.1490   412  0.0455  9.384749e+06  0.1486
+official                  34    6163   560  0.0909   748  0.1214  3.055026e+06  0.0484
+ordinary                1575  286102  4676  0.0163  5970  0.0209  3.167353e+07  0.5014
+other easter fortnight    60   10927   279  0.0255   132  0.0121  1.929614e+06  0.0305
+triduum                   15    2728  2042  0.7485    46  0.0169  1.712593e+07  0.2711 
+pax total 63168851.500777245 A→B on cal days 4229 1338 ord 4676 5970
+share CI A [0.35864699 0.574493  ] B [0.1286675  0.23882498]
+win 5 z 3.5 A% 2.83 calshare A 0.475 B% 2.32 calshare B 0.183 jacc A 1.0
+win 5 z 3.0 A% 3.07 calshare A 0.464 B% 2.58 calshare B 0.179 jacc A 0.921
+win 5 z 5.0 A% 2.25 calshare A 0.504 B% 1.74 calshare B 0.192 jacc A 0.797
+win 8 z 3.5 A% 2.46 calshare A 0.488 B% 1.94 calshare B 0.201 jacc A 0.675
+win 8 z 5.0 A% 1.74 calshare A 0.525 B% 1.28 calshare B 0.22 jacc A 0.547
+model-free 30%: rate 0.07370930922922084 cal share 0.43870606478290836
+Prophet band only A 0.3606536926147705 0.05090057053596091
+grp
+documented    240
+none           75
+unreported     56
+Name: count, dtype: int64 0
+all 371 {'documented': 240, 'none': 75, 'unreported': 56} 0.647 [0.597 0.694]
+crit A now 104 {'documented': 73, 'none': 19, 'unreported': 12} 0.702 [0.608 0.781]
+crit B now 69 {'documented': 48, 'none': 13, 'unreported': 8} 0.696 [0.579 0.792]
+cal 127 {'documented': 87, 'none': 24, 'unreported': 16} 0.685 [0.6   0.759]
+ord 244 {'documented': 153, 'none': 51, 'unreported': 40} 0.627 [0.565 0.685]
+cal                                                 False  True 
+Hallazgo_Principal                                              
+Cierre Programado (Mantenimiento, remodelación)        15      3
+Clima Extremo (Inundaciones severas)                   30      3
+Contingencia Ambiental                                  7      3
+Efecto Sustitución (Falla en Metrobús u otra lí...      6      4
+Evento Cívico / Jornada Electoral                       0      3
+Evento Masivo (Concierto, partido, manifestación)      37      7
+Falla Mecánica (Tren averiado, puertas, desalojo)      23      6
+Falla Oculta (No hay reporte oficial del incide...     40     16
+Falla Técnica / Eléctrica (Cortocircuito, energía)     15      3
+Falsa Alarma (Se investigó y fue ruido normal)         51     24
+Feriado No Oficial / Cultural                           8     50
+Incidente Externo (Persona en vías, riña, salud)       12      5
+unsourced attributed 35
+sin coord 0
+Moran rcal 163 0.175 0.0004
+Moran rord 163 0.352 0.0001
+Moran rordB 163 0.267 0.0001
+Moran tri 163 0.172 0.001
+       mean  rcal  rord  rordB   tri
+mean   1.00  0.03 -0.08  -0.12  0.03
+rcal   0.03  1.00 -0.41  -0.20 -0.52
+rord  -0.08 -0.41  1.00   0.88  0.45
+rordB -0.12 -0.20  0.88   1.00  0.32
+tri    0.03 -0.52  0.45   0.32  1.00
+       linea                         estacion       tri      rcal          mean
+66   linea 3                          copilco -0.642688  0.194969  29760.685121
+79   linea 3                     niños héroes -0.613995  0.264151  16624.201269
+110  linea 6  ferrería/arena ciudad de méxico -0.612172  0.163522  17903.449827
+115  linea 6                         norte 45 -0.578675  0.208861   5361.212926
+113  linea 6                       lindavista -0.573699  0.157233  13638.974625
+111  linea 6           instituto del petróleo -0.572953  0.182390   2563.082468
+       linea              estacion       tri      rcal          mean
+112  linea 6     la villa/basílica -0.166558  0.069182  10162.760669
+96   linea 5   autobuses del norte -0.160742  0.069182  18134.263552
+4    linea 1           chapultepec -0.136896  0.116505  34444.700499
+137  linea 8  cerro de la estrella -0.009648  0.144654   9965.019031
+174  linea b      bosque de aragón  0.159064  0.100629   4906.494804
+145  linea 8            iztapalapa  0.487534  0.125786   9347.643599
+           rcal   rord    tri
+linea                        
+linea 1   0.138  0.019 -0.351
+linea 12  0.153  0.010 -0.433
+linea 2   0.144  0.020 -0.416
+linea 3   0.166  0.015 -0.449
+linea 4   0.136  0.017 -0.405
+linea 5   0.147  0.013 -0.401
+linea 6   0.164  0.015 -0.482
+linea 7   0.147  0.013 -0.431
+linea 8   0.144  0.020 -0.287
+linea 9   0.144  0.017 -0.427
+linea a   0.139  0.017 -0.386
+linea b   0.133  0.017 -0.352
+          rcal     rord      tri
+count  195.000  195.000  195.000
+mean     0.146    0.016   -0.398
+std      0.041    0.007    0.117
+min      0.025    0.003   -0.643
+25%      0.121    0.011   -0.459
+50%      0.145    0.016   -0.405
+75%      0.178    0.021   -0.355
+max      0.264    0.056    0.488
+conf A 1 70299 0.906 0.949 width x 1.34
+conf A 2 58364 0.874 0.959 width x 1.6
+conf A 3 46531 0.889 0.973 width x 1.77
+conf B 1 70299 0.888 0.945 width x 1.38
+conf B 2 58364 0.848 0.957 width x 1.72
+conf B 3 46531 0.865 0.979 width x 2.03

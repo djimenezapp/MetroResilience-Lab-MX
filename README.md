@@ -1,0 +1,63 @@
+# MetroResilience-Lab-MX
+
+Code and data to separate **scheduled** from **unscheduled** ridership anomalies in the Mexico City Metro, using only open daily counts by station (195 line–station series, January 2022 to September 2026).
+
+![Daily share of stations in critical anomaly under two calendars](figures/Figure_2.png)
+
+The same detector (Prophet + robust weekday score) is run twice: with statutory holidays only (calendar A), and with Easter and cultural dates added (calendar B).
+
+## Main results
+
+| Question | Result |
+| --- | --- |
+| What are the anomalies made of? | Calendar dates are 9.2% of days and hold 47.5% of critical anomalies. Teaching the detector those dates removes 68% of them. |
+| Can they be anticipated 1–2 months ahead? | A lookup table of dates reaches an average precision of 0.392; XGBoost, 0.347 (no significant difference). |
+| And on ordinary days? | Average precision is at most 0.044, against a prevalence below 0.02. |
+| Do alerts work prospectively? | Alerted station-days were critical 6.6 times as often as the rest, and 3.6 times once the detector was refreshed. |
+
+![Average precision of five predictors](figures/Figure_3.png)
+
+## Contents
+
+| Folder | What it holds |
+| --- | --- |
+| `code/` | Analysis scripts |
+| `data/` | Cleaned inputs |
+| `results/` | Tables and full numeric output |
+| `figures/` | Figures 1–5 (300 dpi) |
+
+**Data files**
+
+- `ridership_2022-01_2026-09.csv.gz`: daily entries by line and station, summed over payment types. Gómez Farías, spelled two ways in the source, is merged.
+- `frozen_forecast_2026-08_09.csv.gz` and `alerts_2026-08_2027-01.csv`: forecast and alert list produced with data up to 31 July 2026.
+- `investigated_anomalies.csv`: 371 anomalies investigated by hand, with the assigned cause (in Spanish) and whether a source link was recorded.
+- `station_coordinates.csv`: approximate coordinates from a third-party source, not checked against the official layer.
+
+## How to run
+
+```bash
+pip install -r requirements.txt
+python run_all.py
+```
+
+The first run fits about 4,700 Prophet models and trains the classifiers at each origin. Expect about an hour on two cores. Later runs reuse `cache/`.
+
+| Script | Produces |
+| --- | --- |
+| `fits.py` | Prophet fits: 12 cut-off dates × 2 calendars |
+| `run_eval.py` | Rolling-origin predictions of five models |
+| `composition.py` | Anomalies by type of day (Table 1) |
+| `metrics.py` | Predictive scores and horizons (Table 2) |
+| `prospective.py` | Alerts vs. the rest, August–September 2026 (Table 3) |
+| `sensitivity.py` | Detector settings, causes, Moran's I, calibrated intervals |
+| `figs.py` | Figures 1–5 |
+
+## Limits
+
+A critical anomaly is a statistical deviation, not a confirmed incident. The list of cultural dates was compiled after reviewing earlier anomalies, and the prospective window covers two months only.
+
+## Sources and credits
+
+Ridership: Secretaría de Movilidad, [Afluencia diaria del Metro CDMX](https://datos.cdmx.gob.mx/dataset/afluencia-diaria-del-metro-cdmx), Portal de Datos Abiertos de la Ciudad de México.
+
+The original detector, alert list and manual investigation come from Trabajo Terminal 2026-B125, ESCOM-IPN. See `THIRD_PARTY_NOTICES.txt`.
