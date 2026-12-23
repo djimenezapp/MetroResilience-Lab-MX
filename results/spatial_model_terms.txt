@@ -1,0 +1,81 @@
+MORAN Sunday knn [3.043e-01 1.000e-04] net [3.565e-01 1.000e-04] LISA FDR HH [] LL [] mixed []
+MORAN February holiday knn [4.339e-01 1.000e-04] net [5.126e-01 1.000e-04] LISA FDR HH ['Candelaria', 'Merced', 'Fray Servando', 'Morelos', 'Lagunilla', 'Tepito'] LL ['Mixcoac'] mixed []
+MORAN Good Friday knn [0.2152 0.0007] net [0.3344 0.0013] LISA FDR HH [] LL [] mixed []
+MORAN SEP knn [2.233e-01 1.000e-04] net [3.441e-01 1.000e-04] LISA FDR HH ['Allende', 'Zócalo/Tenochtitlan', 'Morelos', 'Lagunilla', 'Tepito'] LL [] mixed []
+MORAN UNAM knn [0.1914 0.0005] net [4.73e-01 1.00e-04] LISA FDR HH ['Chapultepec', 'Polanco'] LL [] mixed []
+MORAN IPN knn [2.32e-01 1.00e-04] net [2.938e-01 2.000e-04] LISA FDR HH [] LL [] mixed []
+MORAN local anomalies knn [3.672e-01 1.000e-04] net [4.627e-01 1.000e-04] LISA FDR HH ['Hidalgo', 'Bellas Artes', 'Allende', 'Zócalo/Tenochtitlan', 'Garibaldi/Lagunilla', 'Lagunilla'] LL ['Tláhuac', 'Tlaltenco', 'Zapotitlán', 'Nopalera', 'Olivos', 'Tezonco', 'Periférico Oriente', 'Calle 11', 'Lomas Estrella'] mixed ['Isabel la Católica']
+MORAN margin knn [2.73e-01 1.00e-04] net [5.17e-01 1.00e-04] LISA FDR HH [] LL ['Coyoacán', 'Tláhuac', 'Tlaltenco', 'Zapotitlán', 'Nopalera', 'Olivos', 'Tezonco', 'Periférico Oriente', 'Calle 11', 'Lomas Estrella', 'San Andrés Tomatlán'] mixed ['Boulevard Puerto Aéreo']
+DAILY MORAN level and week mean 0.145 p10 p90 [0.02  0.279]
+DAILY MORAN known terms mean 0.119 p10 p90 [-0.002  0.248]
+DAILY MORAN complete mean 0.055 p10 p90 [-0.041  0.164]
+DAILY MORAN surprise mean 0.057 p10 p90 [-0.04   0.165]
+SCAN Jamaica radius 4.68 stations 57 RR 1.65 p 0.001 ['Jamaica', 'La Viga', 'Santa Anita', 'Mixiuhca', 'Fray Servando', 'Chabacano', 'San Antonio Abad', 'Coyuya', 'Merced', 'Viaducto', 'Velódromo', 'Pino Suárez', 'Candelaria', 'Moctezuma']
+SCAN Cerro de la Estrella radius 0.85 stations 2 RR 1.72 p 1.0 ['Cerro de la Estrella', 'Iztapalapa']
+SCAN Lindavista radius 1.1 stations 2 RR 1.4 p 1.0 ['Lindavista', 'Deportivo 18 de Marzo']
+SCAN Peñón Viejo radius 1.53 stations 2 RR 1.38 p 1.0 ['Peñón Viejo', 'Acatitla']
+KRIGING LOO RMSE sun mean 16.05 kriging 13.84 regression 15.98 gain % kriging 14 gain % reg 0 variogram [ 62.02 219.06   1.19]
+KRIGING LOO RMSE feb mean 13.05 kriging 9.69 regression 6.12 gain % kriging 26 gain % reg 53 variogram [  0.   189.02   0.87]
+KRIGING LOO RMSE gf mean 15.89 kriging 13.98 regression 13.78 gain % kriging 12 gain % reg 13 variogram [  51.89 1027.46   30.  ]
+KRIGING LOO RMSE unam mean 2.62 kriging 2.18 regression 2.54 gain % kriging 17 gain % reg 3 variogram [ 1.03 24.42 30.  ]
+KRIGING LOO RMSE ipn mean 3.26 kriging 2.89 regression 3.14 gain % kriging 11 gain % reg 4 variogram [ 0.   11.83  1.89]
+KRIGING LOO RMSE loc mean 0.62 kriging 0.5 regression 0.56 gain % kriging 20 gain % reg 11 variogram [0.1  0.32 0.97]
+GWR feb bw 56.0 R2 0.792 0.87 AICc 1052.1 1034.9 Moran res 0.26 0.0005 0.099 0.0205 OLS b [-44.32   0.65  -0.11  11.49] p [0.     0.1673 0.8114 0.    ] sig n [163   0  54 163] range [-62.92  -2.05 -18.21   7.7 ] [-41.62   2.16   2.51  13.69]
+GWR gf bw 54.0 R2 0.285 0.616 AICc 1317.9 1277.9 Moran res 0.319 0.0005 0.216 0.0005 OLS b [-55.33  -2.43   3.21   8.15] p [0.     0.0235 0.0034 0.    ] sig n [163   7  31 106] range [-56.84  -9.22 -10.7    2.21] [-30.08   1.72  28.99  32.6 ]
+GWR loc bw 74.0 R2 0.244 0.484 AICc -3.3 -24.3 Moran res 0.221 0.0005 0.1 0.0135 OLS b [ 0.75 -0.   -0.09  0.09] p [0.     0.9475 0.     0.    ] sig n [163   0  91  84] range [ 0.38 -0.07 -0.47 -0.03] [0.9  0.07 0.11 0.3 ]
+SILHOUETTE {2: 0.333, 3: 0.343, 4: 0.229, 5: 0.2, 6: 0.21, 7: 0.209, 8: 0.213}
+TYPES 3 [ 13 113  37] ARI fuzzy 0.6 ward 0.79 subsample 0.9 neighbours same type 0.64 chance 0.537 p 0.001
+    sat   sun   feb    gf   mom  sep  unam  ipn  loc      dem   dc
+l                                                                 
+0 -39.6 -63.8 -56.7 -65.2 -30.1 -8.4  -5.6 -9.4  0.9  19077.8  7.2
+1 -25.3 -53.8 -48.4 -57.7 -18.3 -2.9  -2.0 -0.5  1.0  21809.2  7.4
+2   1.6 -25.9 -27.5 -44.6 -11.1  0.0  -1.6  0.8  1.8  19269.9  4.8
+   0 ['Popotla', 'Colegio Militar', 'Normal', 'Niños Héroes', 'Copilco', 'Universidad', 'Politécnico', 'Ferrería/Arena Ciudad de México', 'Lindavista', 'Iztacalco', 'Deportivo Oceanía', 'Villa de Aragón', 'San Andrés Tomatlán']
+   1 ['Pantitlán', 'Zaragoza', 'Balbuena', 'Moctezuma', 'Isabel la Católica', 'Salto del Agua', 'Balderas', 'Cuauhtémoc', 'Insurgentes', 'Sevilla', 'Juanacatlán', 'Tacubaya', 'Cuatro Caminos', 'Panteones', 'Tacuba', 'Cuitláhuac', 'San Cosme', 'Revolución', 'San Antonio Abad', 'Chabacano', 'Viaducto', 'Xola', 'Villa de Cortés', 'Nativitas', 'Portales', 'Ermita']
+   2 ['Gómez Farías', 'Boulevard Puerto Aéreo', 'San Lázaro', 'Candelaria', 'Merced', 'Pino Suárez', 'Chapultepec', 'Observatorio', 'Hidalgo', 'Bellas Artes', 'Allende', 'Zócalo/Tenochtitlan', 'Guerrero', 'Santa Anita', 'Jamaica', 'Fray Servando', 'Morelos', 'Autobuses del Norte', 'Terminal Aérea', 'La Villa/Basílica', 'Garibaldi/Lagunilla', 'San Juan de Letrán', 'La Viga', 'Apatlaco', 'Iztapalapa', 'Ciudad Deportiva']
+TYPES 4 [11 79 56 17] ARI fuzzy 0.69 ward 0.36 subsample 0.83 neighbours same type 0.472 chance 0.365 p 0.001
+    sat   sun   feb    gf   mom  sep  unam   ipn  loc      dem   dc
+l                                                                  
+0 -38.4 -62.9 -55.7 -63.9 -30.5 -9.2  -5.0 -10.9  0.9  16581.4  7.1
+1 -29.7 -57.3 -50.9 -60.6 -19.2 -3.2  -2.5  -0.7  0.9  22198.9  7.6
+2 -13.9 -42.6 -41.2 -48.8 -14.6 -2.0  -1.4   0.3  1.5  18960.0  7.0
+3  13.9 -15.3 -16.5 -47.0 -12.1  2.1  -1.5   0.8  1.8  25151.0  2.6
+   0 ['Popotla', 'Colegio Militar', 'Normal', 'Copilco', 'Politécnico', 'Ferrería/Arena Ciudad de México', 'Lindavista', 'Iztacalco', 'Deportivo Oceanía', 'Villa de Aragón', 'San Andrés Tomatlán']
+   1 ['Pantitlán', 'Balbuena', 'Isabel la Católica', 'Balderas', 'Cuauhtémoc', 'Sevilla', 'Juanacatlán', 'Cuatro Caminos', 'Panteones', 'San Cosme', 'San Antonio Abad', 'Viaducto', 'Xola', 'Villa de Cortés', 'Ermita', 'General Anaya', 'Indios Verdes', 'Deportivo 18 de Marzo', 'La Raza', 'Niños Héroes', 'Hospital General', 'Centro Médico', 'Etiopía/Plaza de la Transparencia', 'Eugenia', 'División del Norte', 'Zapata']
+   2 ['Zaragoza', 'Gómez Farías', 'Boulevard Puerto Aéreo', 'Moctezuma', 'Salto del Agua', 'Insurgentes', 'Chapultepec', 'Tacubaya', 'Tacuba', 'Cuitláhuac', 'Revolución', 'Hidalgo', 'Chabacano', 'Nativitas', 'Portales', 'Tasqueña', 'Potrero', 'Tlatelolco', 'Guerrero', 'Juárez', 'Miguel Ángel de Quevedo', 'Santa Anita', 'Jamaica', 'Fray Servando', 'Canal del Norte', 'Consulado']
+   3 ['San Lázaro', 'Candelaria', 'Merced', 'Pino Suárez', 'Observatorio', 'Bellas Artes', 'Allende', 'Zócalo/Tenochtitlan', 'Morelos', 'Autobuses del Norte', 'La Villa/Basílica', 'Garibaldi/Lagunilla', 'San Juan de Letrán', 'Lagunilla', 'Tepito', 'Romero Rubio', 'Bosque de Aragón']
+TYPES 5 [39 11 60 36 17] ARI fuzzy 0.9 ward 0.52 subsample 0.85 neighbours same type 0.399 chance 0.252 p 0.001
+    sat   sun   feb    gf   mom  sep  unam   ipn  loc      dem   dc
+l                                                                  
+0 -36.1 -63.6 -57.1 -63.9 -19.5 -3.4  -2.0  -0.1  0.9  19013.8  6.7
+1 -38.4 -62.9 -55.7 -63.9 -30.5 -9.2  -5.0 -10.9  0.9  16581.4  7.1
+2 -21.0 -48.9 -43.7 -55.9 -18.2 -2.8  -2.5  -1.0  0.9  24656.0  8.3
+3 -12.6 -41.6 -41.3 -46.4 -13.3 -1.9  -1.3   0.7  1.8  16515.9  6.4
+4  13.9 -15.3 -16.5 -47.0 -12.1  2.1  -1.5   0.8  1.8  25151.0  2.6
+   0 ['Balderas', 'Cuauhtémoc', 'Sevilla', 'Juanacatlán', 'San Cosme', 'San Antonio Abad', 'Ermita', 'Niños Héroes', 'Hospital General', 'Etiopía/Plaza de la Transparencia', 'Eugenia', 'División del Norte', 'Universidad', 'Talismán', 'Martín Carrera', 'Instituto del Petróleo', 'El Rosario', 'Norte 45', 'Vallejo', 'Aquiles Serdán', 'Camarones', 'San Joaquín', 'Polanco', 'Auditorio', 'San Pedro de los Pinos', 'San Antonio']
+   1 ['Popotla', 'Colegio Militar', 'Normal', 'Copilco', 'Politécnico', 'Ferrería/Arena Ciudad de México', 'Lindavista', 'Iztacalco', 'Deportivo Oceanía', 'Villa de Aragón', 'San Andrés Tomatlán']
+   2 ['Pantitlán', 'Zaragoza', 'Balbuena', 'Moctezuma', 'Isabel la Católica', 'Tacubaya', 'Cuatro Caminos', 'Panteones', 'Tacuba', 'Viaducto', 'Xola', 'Villa de Cortés', 'Portales', 'General Anaya', 'Tasqueña', 'Indios Verdes', 'Deportivo 18 de Marzo', 'La Raza', 'Tlatelolco', 'Centro Médico', 'Zapata', 'Coyoacán', 'Viveros/Derechos Humanos', 'Canal del Norte', 'Consulado', 'Bondojito']
+   3 ['Gómez Farías', 'Boulevard Puerto Aéreo', 'Salto del Agua', 'Insurgentes', 'Chapultepec', 'Cuitláhuac', 'Revolución', 'Hidalgo', 'Chabacano', 'Nativitas', 'Potrero', 'Guerrero', 'Juárez', 'Miguel Ángel de Quevedo', 'Santa Anita', 'Jamaica', 'Fray Servando', 'Terminal Aérea', 'Refinería', 'La Viga', 'Apatlaco', 'Aculco', 'Iztapalapa', 'Cerro de la Estrella', 'Puebla', 'Ciudad Deportiva']
+   4 ['San Lázaro', 'Candelaria', 'Merced', 'Pino Suárez', 'Observatorio', 'Bellas Artes', 'Allende', 'Zócalo/Tenochtitlan', 'Morelos', 'Autobuses del Norte', 'La Villa/Basílica', 'Garibaldi/Lagunilla', 'San Juan de Letrán', 'Lagunilla', 'Tepito', 'Romero Rubio', 'Bosque de Aragón']
+components 1
+SKATER 2 explained % 15.5 k-means same k 32.4 [ 36 127]
+SKATER 3 explained % 23.2 k-means same k 46.3 [ 24  12 127]
+SKATER 4 explained % 26.5 k-means same k 54.3 [24 12 89 38]
+SKATER 5 explained % 28.4 k-means same k 59.4 [24 12 48 38 41]
+SKATER 6 explained % 30.6 k-means same k 63.0 [24 12 37 38 41 11]
+SKATER 7 explained % 31.9 k-means same k 65.9 [24 12 29 38 41  8 11]
+SKATER 8 explained % 33.1 k-means same k 68.0 [24 12 18 38 41 11  8 11]
+    sat   sun   feb    gf   mom  sep  unam  ipn  loc    dc
+l                                                         
+0 -15.1 -42.2 -39.8 -53.6 -14.4 -1.4  -2.4  0.1  1.4   7.8
+1  20.7 -20.2 -16.6 -57.5 -12.4  1.8  -0.5  1.0  2.0   1.1
+2 -21.3 -51.4 -46.9 -50.6 -16.3 -2.9  -1.5  0.1  1.3   5.4
+3 -32.4 -58.6 -53.4 -61.6 -19.8 -2.9  -2.5 -0.4  0.9   7.4
+4 -22.1 -47.6 -44.5 -54.5 -19.9 -4.0  -2.9 -3.1  1.2   6.3
+5 -24.7 -48.2 -44.1 -54.5 -19.0 -3.6  -2.4 -1.4  0.5  15.5
+   0 ['Pantitlán', 'Zaragoza', 'Gómez Farías', 'Boulevard Puerto Aéreo', 'Balbuena', 'Moctezuma', 'San Lázaro', 'Terminal Aérea', 'Hangares', 'Puebla', 'Ciudad Deportiva', 'Velódromo', 'Mixiuhca', 'Agrícola Oriental', 'Canal de San Juan', 'Tepalcates', 'Guelatao', 'Peñón Viejo', 'Acatitla', 'Santa Marta']
+   1 ['Candelaria', 'Merced', 'Pino Suárez', 'Bellas Artes', 'Allende', 'Zócalo/Tenochtitlan', 'Fray Servando', 'Morelos', 'Garibaldi/Lagunilla', 'San Juan de Letrán', 'Lagunilla', 'Tepito']
+   2 ['Isabel la Católica', 'Salto del Agua', 'Balderas', 'Cuauhtémoc', 'Insurgentes', 'Sevilla', 'Chapultepec', 'San Antonio Abad', 'Chabacano', 'Viaducto', 'Xola', 'Villa de Cortés', 'Nativitas', 'Portales', 'Ermita', 'General Anaya', 'Tasqueña', 'Juárez', 'Santa Anita', 'Jamaica']
+   3 ['Juanacatlán', 'Tacubaya', 'Observatorio', 'Cuatro Caminos', 'Panteones', 'Tacuba', 'Cuitláhuac', 'Niños Héroes', 'Hospital General', 'Centro Médico', 'Etiopía/Plaza de la Transparencia', 'Eugenia', 'División del Norte', 'Zapata', 'Coyoacán', 'Viveros/Derechos Humanos', 'Miguel Ángel de Quevedo', 'Copilco', 'Universidad', 'El Rosario']
+   4 ['Popotla', 'Colegio Militar', 'Normal', 'San Cosme', 'Revolución', 'Hidalgo', 'Indios Verdes', 'Deportivo 18 de Marzo', 'Potrero', 'La Raza', 'Tlatelolco', 'Guerrero', 'Canal del Norte', 'Consulado', 'Bondojito', 'Talismán', 'Martín Carrera', 'Politécnico', 'Instituto del Petróleo', 'Autobuses del Norte']
+   5 ['Tláhuac', 'Tlaltenco', 'Zapotitlán', 'Nopalera', 'Olivos', 'Tezonco', 'Periférico Oriente', 'Calle 11', 'Lomas Estrella', 'San Andrés Tomatlán', 'Culhuacán']
