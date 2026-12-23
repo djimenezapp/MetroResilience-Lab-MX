@@ -52,12 +52,13 @@ The first run fits about 4,700 Prophet models and trains the classifiers at each
 | `prospective.py` | Alerts vs. the rest, August–September 2026 (Table 3) |
 | `sensitivity.py` | Detector settings, causes, Moran's I, calibrated intervals |
 | `figs.py` | Figures 1–5 |
+| `eda.py` | `visor/eda.json`: data quality, distributions, month and weekday patterns, concentration and correlation between lines. Run after `fits.py` |
 | `spatial_techniques.py` | `visor/espacial.json`: Moran and LISA with FDR, Gi*, kriging, IDW and KNN, Voronoi, k-means and Fuzzy C-Means, SKATER, Kulldorff scan and GWR over 163 stations |
 | `ts_models.py`, `ts_decomposition.py`, `ts_evaluation.py` | `visor/series.json`: MSTL, ADF and KPSS, ACF and PACF, PELT level shifts, and eight 90-day forecasting models for the network and 12 lines over 19 monthly origins. Run in that order, after `fits.py`; about 10 minutes on two cores |
 
 ## Interactive viewer
 
-`visor/` is a static page with a map of the 195 series, the daily timeline, each station's history, the model comparison and nine map views based on spatial techniques, and a time-series section with decomposition, autocorrelation, level shifts and forecasts. To open it locally:
+`visor/` is a static page with a map of the 195 series, the daily timeline, each station's history, the model comparison and nine map views based on spatial techniques, a time-series section with decomposition, autocorrelation, level shifts and forecasts, and an interactive exploratory analysis. The page is organised by the six CRISP-DM phases. To open it locally:
 
 ```bash
 python -m http.server 8000 --directory visor
